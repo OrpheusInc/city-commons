@@ -28,7 +28,7 @@ Open http://localhost:4173. When you can walk around Dupont Circle, you're ready
 
 ## Build a square
 
-1. **Claim it.** Choose an open square on the map and open a "Claim a square" issue. A claim lasts seven days. Comment on the issue if you need longer. Without an update, the square opens again.
+1. **Claim it.** Choose an open square on [the map](https://opencitycommons.org/#map) and open a "Claim a square" issue. A claim lasts seven days. Comment on the issue if you need longer. Without an update, the square opens again.
 2. **Build it.** Copy the instructions from the map into Claude Code. They tell it to follow [SQUARE-BRIEF.md](SQUARE-BRIEF.md).
 3. **Look at it.** Walk around and correct what feels wrong before you send it in.
 4. **Package it.** Zip the finished model files and attach the zip to a release on your own fork.

@@ -2,7 +2,7 @@
 
 A free, open 3D model of Washington, DC, built by volunteers one 500 by 500 meter square at a time. After DC, we hope to help other cities do the same.
 
-The website is coming soon. Until then, start with [how to contribute](CONTRIBUTING.md).
+**[See the map and pick a square](https://opencitycommons.org)** · [Walk Dupont Circle](https://opencitycommons.org/explore/) · [How to contribute](CONTRIBUTING.md)
 
 Inspired by [The Manhattan Project](https://the-manhattan-project-grok.com), an explorable 3D New York. This is a separate project that uses none of its code or models.
 
