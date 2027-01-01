@@ -1,0 +1,103 @@
+name: Site
+
+# Pull requests: build and test only. They never get access to AWS.
+# main: build, test, then publish to opencitycommons.org.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      commit:
+        description: Publish an earlier commit from main (full ID). Leave empty for the latest.
+        required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-${{ github.event_name == 'pull_request' && github.ref || 'publish' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: ${{ inputs.commit && '0' || '1' }}
+          persist-credentials: false
+      - name: Go back to an earlier commit
+        if: inputs.commit
+        env:
+          COMMIT: ${{ inputs.commit }}
+        run: |
+          [[ "$COMMIT" =~ ^[0-9a-f]{40}$ ]] || { echo "Use the full 40-character commit ID."; exit 1; }
+          git merge-base --is-ancestor "$COMMIT" HEAD || { echo "That commit isn't on main."; exit 1; }
+          git checkout --detach "$COMMIT"
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - run: npm run build
+      - run: node scripts/assemble-site.mjs
+      - run: node scripts/smoke-site.mjs
+      - name: Pack the tested site
+        run: tar -cf site.tar -C _site .
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: site
+          path: site.tar
+          retention-days: 7
+
+  publish:
+    needs: build
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.AWS_ROLE_ARN != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      id-token: write
+    env:
+      BUCKET: ${{ vars.SITE_BUCKET }}
+      DISTRIBUTION: ${{ vars.SITE_DISTRIBUTION }}
+    steps:
+      - uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
+        with:
+          name: site
+      - run: mkdir _site && tar -xf site.tar -C _site
+      - uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
+        with:
+          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+          aws-region: us-east-1
+      - name: Upload
+        run: |
+          # Every file type must be listed below. This stops the run before anything is published if a new one appears.
+          expected=$(find _site -type f | wc -l)
+          listed=$(find _site -type f -regextype posix-extended -regex '.*\.(glb|dds|bin|webp|jpg|svg|woff2|txt|css|js|json|html)' | wc -l)
+          [ "$expected" = "$listed" ] || { echo "Some files have a type that isn't listed in this workflow."; exit 1; }
+          # Browsers check for a newer copy on each visit. CloudFront keeps its copy until we clear it below.
+          cache="public, max-age=0, s-maxage=31536000, must-revalidate"
+          put() { # put <extension> <content type> [more options]
+            local ext="$1" type="$2"; shift 2
+            aws s3 cp _site "s3://$BUCKET" --recursive --only-show-errors --exclude "*" --include "*.$ext" \
+              --content-type "$type" --cache-control "$cache" "$@"
+          }
+          put glb model/gltf-binary --content-encoding gzip
+          put dds image/vnd-ms.dds --content-encoding gzip
+          put bin application/octet-stream --content-encoding gzip
+          put webp image/webp
+          put jpg image/jpeg
+          put svg image/svg+xml
+          put woff2 font/woff2
+          put txt "text/plain; charset=utf-8"
+          put css "text/css; charset=utf-8"
+          put js "text/javascript; charset=utf-8"
+          put json application/json
+          put html "text/html; charset=utf-8"
+          # Remove files that are no longer part of the site.
+          aws s3 sync _site "s3://$BUCKET" --delete --size-only --only-show-errors
+      - name: Show the new version
+        run: |
+          id=$(aws cloudfront create-invalidation --distribution-id "$DISTRIBUTION" --paths "/*" --query Invalidation.Id --output text)
+          aws cloudfront wait invalidation-completed --distribution-id "$DISTRIBUTION" --id "$id"

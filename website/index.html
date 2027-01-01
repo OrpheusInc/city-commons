@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>City Commons: build Washington, DC in 3D</title>
+<meta name="claude:search" content="Public website for City Commons, a free crowdsourced project to build an explorable 3D model of Washington, DC in half-kilometer squares. Visitors see a live progress map of 693 squares, pick an open one and copy build instructions for Claude Code. Street-sign green, brick red and large 3D city screenshots.">
+<meta name="description" content="A free, open 3D model of Washington, DC, built by volunteers one half-kilometer square at a time. Pick a square and build it with Claude Code.">
+<meta property="og:title" content="City Commons: build Washington, DC in 3D">
+<meta property="og:description" content="A free, open 3D city, built by volunteers one square at a time.">
+<meta property="og:image" content="https://opencitycommons.org/img/share.jpg">
+<meta property="og:url" content="https://opencitycommons.org/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://opencitycommons.org/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%2300633f'/%3E%3Cpath d='M4 4h3v3H4zM9 4h3v3H9zM4 9h3v3H4z' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Overpass;font-weight:400;font-display:swap;src:url(fonts/overpass-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Overpass;font-weight:600;font-display:swap;src:url(fonts/overpass-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Overpass;font-weight:700;font-display:swap;src:url(fonts/overpass-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Overpass;font-weight:800;font-display:swap;src:url(fonts/overpass-latin-800-normal.woff2) format('woff2')}
+/* DC street signs: green plates, white lettering. Brick squares turn sign-green as they are built. */
+:root{color-scheme:light;--sign:#00633f;--deep:#00402a;--brick:#a8452f;--gold:#ffc42e;--ink:#16211c;--soft:#4c5a53;--line:#d3dad6;--b1:#edd8cf;--b2:#d9a08c;--b3:#b9634b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Overpass,"Helvetica Neue",sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0}h1,h2,h3{line-height:1.08;font-weight:800;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,50px)}h3{font-size:21px}
+a{color:var(--sign)}.in{max-width:1240px;margin:auto;padding-inline:20px}
+section{padding-block:clamp(56px,8vw,104px)}.lead{font-size:19px;color:var(--soft);max-width:62ch;margin-top:14px}
+[hidden]{display:none!important}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px 7px;border-radius:6px;border:2px solid var(--gold);background:var(--gold);color:var(--ink);font:700 17px/1.2 Overpass,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#ffd55f;border-color:#ffd55f}.btn.alt{background:transparent;border-color:currentColor;color:inherit}.btn.alt:hover{background:#ffffff22}
+.btn[aria-disabled=true]{background:#e7ebe9;border-color:#e7ebe9;color:var(--soft);cursor:not-allowed}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;box-shadow:0 0 0 3px var(--ink)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--sign);color:#fff}
+header .in{display:flex;align-items:center;gap:24px;min-height:60px}
+header a{color:#fff;text-decoration:none;font-weight:600;padding-block:10px}header a:hover{text-decoration:underline;text-underline-offset:5px}
+.brand{font-size:21px;font-weight:800;margin-right:auto;white-space:nowrap}
+@media(max-width:760px){header .opt{display:none}header .in{gap:16px}}
+.hero{position:relative;min-height:min(820px,calc(100svh - 60px));display:flex;align-items:flex-end;padding:0;background:#7d8f86}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero .in{position:relative;width:100%;padding-block:32px clamp(24px,5vw,56px)}
+.plate{background:var(--sign);color:#fff;border-radius:14px;padding:9px;max-width:540px;box-shadow:0 18px 50px #0006}
+.plate>div{border:3px solid #fff;border-radius:8px;padding:clamp(20px,3.4vw,36px)}
+.plate h1{font-size:clamp(34px,4.6vw,54px)}.plate p{font-size:19px;margin-top:14px;max-width:48ch}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.by{display:inline-block;margin-top:14px;background:#fffffff0;border-radius:6px;padding:6px 12px 4px;font-size:15px}
+</style>
+<header><div class="in"><a class="brand" href="#top">City Commons</a><a href="#map">Map</a><a class="opt" href="#build">How to build</a><a class="opt" href="#quality">Quality</a><a class="opt" href="#next">What’s next</a><a data-repo hidden href="#">GitHub</a></div></header>
+<main id="top">
+<section class="hero"><img src="img/air-1.webp" width="1440" height="900" alt="Aerial view of the 3D model of Dupont Circle: a round park full of trees with avenues and brick and stone buildings around it" fetchpriority="high">
+<div class="in"><div class="plate"><div><h1>Help build Washington, DC in 3D</h1><p>A free, open model of the whole city that anyone can walk through. Volunteers build it one half-kilometer square at a time, with Claude Code.</p><div class="acts"><a class="btn" href="#map">Pick your square</a><a class="btn alt" data-explore hidden href="#">Walk Dupont Circle</a><a class="btn alt" data-noexplore href="#look">See the first square</a></div></div></div><p class="by">This is the model, not a photograph. The 3D walk works best in Chrome on a desktop computer. Inspired by <a href="https://the-manhattan-project-grok.com">The Manhattan Project</a>.</p></div></section>
+
+<style>
+.mapsec{background:#f3f6f4}.early{margin-top:18px;max-width:66ch;background:var(--gold);border-radius:8px;padding:12px 18px 10px}
+.score{display:flex;flex-wrap:wrap;gap:10px 44px;margin:26px 0 30px}.score div{font-size:16px;color:var(--soft)}.score b{display:block;font-size:46px;line-height:1;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums}.score .g b{color:var(--sign)}
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-bottom:18px}.tools label{font-weight:600;font-size:15px}
+.tools input[type=search]{display:block;width:min(320px,80vw);min-height:48px;margin-top:4px;padding:10px 14px 7px;border:2px solid var(--ink);border-radius:6px;background:#fff;color:var(--ink);font:400 17px Overpass,sans-serif}
+.tools .btn{background:#fff;border-color:var(--ink)}.tools .btn:hover{background:#e6ece9}.tools .btn[aria-pressed=true]{background:var(--ink);color:#fff}
+.maprow{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:36px;align-items:start}
+#grid{display:block;width:100%;height:auto;cursor:pointer;touch-action:manipulation;border-radius:8px}
+#grid rect{transition:opacity .15s}#grid .dim{opacity:.16}
+.key{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px;color:var(--soft);margin-top:12px}.key i{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:7px;vertical-align:-1px}
+.card{position:sticky;top:84px;background:#fff;border-radius:12px;border:1px solid var(--line);overflow:hidden}
+.card .top{background:var(--brick);color:#fff;padding:20px 24px 16px}.card.built .top{background:var(--sign)}.card.progress .top{background:var(--gold);color:var(--ink)}
+.card .top h3{font-size:30px}.card .body{padding:20px 24px 24px;display:grid;gap:16px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:0;font-size:16px}dt{color:var(--soft)}dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.card .btn{width:100%}.card .btn.alt{color:var(--ink)}.card .btn.alt:hover{background:#eef2f0}.note{font-size:15px;color:var(--soft)}
+@media(max-width:860px){.maprow{grid-template-columns:minmax(0,1fr)}.card{position:static}}
+</style>
+<section class="mapsec" id="map"><div class="in"><h2>Brick squares are waiting to be built</h2><p class="lead">Each square is 500 by 500 meters. Together they cover every one of the city’s 165,326 mapped structures. Choose one you know well.</p><p class="early"><strong>We’re in early testing.</strong> The first volunteers are helping us find out what’s missing. Expect rough edges, and expect your square to take a while to join the shared map.</p>
+<div class="score" id="score"><div class="g"><b id="nb">1</b>built</div><div><b id="np">3</b>in progress</div><div><b id="no">689</b>open</div></div>
+<div class="tools"><label for="q">Find a neighborhood<input type="search" id="q" list="hoods" placeholder="Try Petworth" autocomplete="off"></label><datalist id="hoods"></datalist><button class="btn" id="easy" aria-pressed="false">Show small squares</button><button class="btn" id="any">Choose one for me</button></div>
+<div class="maprow"><div><svg id="grid" viewBox="0 0 540 660" tabindex="0" role="application" aria-label="Map of 693 squares covering Washington, DC. Use the arrow keys to move between squares. Details appear beside the map."></svg>
+<div class="key"><span><i style="background:var(--sign)"></i>Built</span><span><i style="background:var(--gold)"></i>In progress</span><span><i style="background:var(--b1)"></i>Open, under 50 structures</span><span><i style="background:var(--b2)"></i>50 to 299</span><span><i style="background:var(--b3)"></i>300 or more</span></div></div>
+<div class="card" id="card"><div class="top"><p id="cs"></p><h3 id="ct"></h3></div><div class="body"><dl><dt>Square</dt><dd id="cid"></dd><dt>Structures</dt><dd id="cn"></dd><dt>Bounds</dt><dd id="cb"></dd></dl><p id="cm"></p><div id="ca" style="display:grid;gap:10px"></div><p class="note" id="msg" aria-live="polite"></p></div></div></div></div></section>
+
+<style>
+#look{background:var(--deep);color:#fff;padding-bottom:clamp(40px,6vw,72px)}#look .lead{color:#cfe0d7}
+.reel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:32px;padding-inline:max(20px,calc((100vw - 1200px)/2));scroll-padding-inline:max(20px,calc((100vw - 1200px)/2));padding-bottom:14px}
+.reel figure{margin:0;flex:0 0 min(860px,86vw);scroll-snap-align:start}.reel img{display:block;width:100%;height:auto;border-radius:8px}.reel figcaption{margin-top:10px;font-weight:600}
+.nav{display:flex;gap:10px;margin-top:14px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:28px;margin-top:36px}.facts p{color:#cfe0d7;margin-top:6px}
+</style>
+<section id="look"><div class="in"><h2>Dupont Circle is the first square</h2><p class="lead">AI agents built it from open city data, with one person checking in. These are screenshots from the model running in a browser.</p></div>
+<div class="reel" id="reel" tabindex="0" role="region" aria-label="Screenshots of Dupont Circle">
+<figure><img loading="lazy" src="img/patterson-1.webp" width="1440" height="900" alt="White marble mansion with carved details on a street corner"><figcaption>Patterson Mansion</figcaption></figure>
+<figure><img loading="lazy" src="img/street-q.webp" width="1440" height="900" alt="Shaded sidewalk beside brick and painted rowhouses"><figcaption>Q Street</figcaption></figure>
+<figure><img loading="lazy" src="img/fountain-1.webp" width="1440" height="900" alt="Marble fountain with falling water in a paved circle"><figcaption>Dupont Circle fountain</figcaption></figure>
+<figure><img loading="lazy" src="img/metro-q-1.webp" width="1440" height="900" alt="Metro escalators under a curved glass canopy"><figcaption>Q Street Metro entrance</figcaption></figure>
+<figure><img loading="lazy" src="img/street-nh.webp" width="1440" height="900" alt="Wide avenue lined with rowhouses and parked cars"><figcaption>New Hampshire Avenue</figcaption></figure>
+<figure><img loading="lazy" src="img/whittemore-1.webp" width="1440" height="900" alt="Brick house with a sweeping slate roof"><figcaption>Whittemore House</figcaption></figure>
+<figure><img loading="lazy" src="img/dupont-building-1.webp" width="1440" height="900" alt="Narrow wedge-shaped brick building where two avenues meet"><figcaption>Dupont Circle Building</figcaption></figure>
+<figure><img loading="lazy" src="img/air-2.webp" width="1440" height="900" alt="Rooftops and avenues seen from the air"><figcaption>From the air</figcaption></figure></div>
+<div class="in"><div class="nav"><button class="btn alt" id="prev">Previous</button><button class="btn alt" id="nextb">Next</button></div>
+<div class="facts"><div><h3>370 buildings</h3><p>Every outline is within half a meter of the city’s own survey.</p></div><div><h3>482 street trees</h3><p>Each one stands where the city recorded it.</p></div><div><h3>Still improving</h3><p>Trees look too alike, streets are too clean, and it uses more memory than we want. Some details, such as shop names, are invented.</p></div></div></div></section>
+
+<style>
+.steps{list-style:none;padding:0;margin-top:36px;border-top:3px solid var(--sign)}
+.steps li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:8px 40px;padding:22px 0;border-bottom:1px solid var(--line)}.steps p{max-width:62ch}
+.small{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:20px 40px;margin-top:64px}.small h2{font-size:clamp(27px,3vw,36px)}
+.small ul{padding-left:20px;display:grid;gap:12px}.small li::marker{color:var(--brick)}
+@media(max-width:720px){.steps li,.small{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="build"><div class="in"><h2>How to build a square</h2><p class="lead">You need your own Claude subscription, a computer with a graphics chip and about a day for it to run in the background. Claude Code does the building.</p>
+<ol class="steps"><li><h3>Claim it</h3><p>Pick an open square on the map. It’s yours for seven days, then it opens up again so nobody is left waiting.</p></li><li><h3>Hand it to Claude Code</h3><p>Copy the instructions for your square. They contain its exact borders, the data sources and every check it has to pass.</p></li><li><h3>Check in now and then</h3><p>Look at the screenshots and say what feels wrong. You know the neighborhood; Claude doesn’t.</p></li><li><h3>Send it in</h3><p>Open a pull request with the finished models and the list of sources. We accept model files, not program code, so the site stays safe for everyone.</p></li><li><h3>See it on the map</h3><p>We run every check again ourselves. When your square passes, it goes live with your name on it.</p></li></ol>
+<div class="small"><h2>Only have an hour?</h2><ul><li><strong>Fix a building.</strong> Correct a front that looks wrong on a street you know.</li><li><strong>Share photos.</strong> Take your own pictures of a block and release them under an open license.</li><li><strong>Review a square.</strong> Tell us whether it looks like the real place.</li><li><strong>Improve something shared.</strong> Better trees, lamps and cars make every square better.</li></ul></div></div></section>
+
+<style>
+#quality{background:var(--brick);color:#fff}#quality .lead{color:#fbe6df}
+.levels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;margin-top:36px;align-items:end}
+.levels div{background:#fff;color:var(--ink);padding:24px}.levels div:nth-child(1){min-height:210px;border-radius:8px 0 0 8px}.levels div:nth-child(2){min-height:270px}.levels div:nth-child(3){min-height:330px;border-radius:0 8px 8px 0}
+.levels h3{font-size:30px;color:var(--brick)}.levels p{margin-top:10px}
+@media(max-width:720px){.levels{grid-template-columns:minmax(0,1fr)}.levels div:nth-child(n){min-height:0;border-radius:8px}}
+.rules{columns:2;column-gap:48px;margin-top:36px;padding-left:20px}.rules li{break-inside:avoid;margin-bottom:12px}@media(max-width:720px){.rules{columns:1}}
+</style>
+<section id="quality"><div class="in"><h2>Every square earns its place</h2><p class="lead">A square can go live at Bronze and climb from there, so the city fills in early and keeps getting better.</p>
+<div class="levels"><div><h3>Bronze</h3><p>Buildings, streets and trees are all present and in the right place. You can walk it without falling through.</p></div><div><h3>Silver</h3><p>It also looks right. Independent AI reviewers compare fixed views with photographs and average at least 3.8 out of 5.</p></div><div><h3>Gold</h3><p>Someone who knows the neighborhood has walked through it and agrees that it feels like the real place.</p></div></div>
+<ul class="rules"><li>Use open data and openly licensed photographs only. No Google, Apple or Bing imagery.</li><li>List the source and license of everything you use.</li><li>Mark what was measured, estimated or invented.</li><li>Model what anyone can see from the street. No private homes, real people or license plates. Public interiors come later, as their own layer.</li><li>At protected government sites, use public sources and building exteriors only.</li><li>Use your own Claude account. Never share a login with us or anyone else.</li></ul></div></section>
+
+<style>
+
+.layers{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:20px 40px;margin-top:64px}.layers h3{font-size:clamp(27px,3vw,36px)}.layers .now{margin-top:12px;color:var(--soft)}
+.layers ul{list-style:none;padding:0;border-top:3px solid var(--sign)}.layers li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px;padding:16px 0 14px;border-bottom:1px solid var(--line)}.layers li b{font-size:19px}.layers li span{font-size:15px;font-weight:600;color:var(--brick)}.layers li p{grid-column:1/-1;max-width:60ch}
+@media(max-width:720px){.layers{grid-template-columns:minmax(0,1fr)}}
+#next{background:#fff}.road{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:40px}
+.road div{border-top:14px solid var(--sign);padding:18px 28px 0 0}.road div:nth-child(2){border-color:#6fa98f}.road div:nth-child(3){border-color:#c9ddd3}.road h3{font-size:27px}.road p{margin-top:8px}
+@media(max-width:720px){.road{grid-template-columns:minmax(0,1fr);gap:28px}}
+.credit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:16px 40px;margin-top:72px;padding-top:32px;border-top:1px solid var(--line)}.credit p+p{margin-top:14px}@media(max-width:720px){.credit{grid-template-columns:minmax(0,1fr)}}
+.end{background:var(--sign);color:#fff;text-align:center}.end .acts{justify-content:center}.end p{font-size:19px;margin-top:12px}
+footer{background:var(--deep);color:#cfe0d7;font-size:15px;padding-block:32px}footer a{color:#fff}footer p+p{margin-top:8px}
+</style>
+<section id="next"><div class="in"><h2>First DC. Then your city.</h2><p class="lead">The goal is a shared, open copy of real places that belongs to everyone.</p>
+<div class="road"><div><h3>Washington, DC</h3><p>Fill in all 693 squares and learn how a crowd can build a city well.</p></div><div><h3>More cities</h3><p>Reuse the same tools and checks anywhere with good open data. Local volunteers lead each one.</p></div><div><h3>Beyond cities</h3><p>Towns, campuses, parks and trails. Later, models detailed enough to help test robots and plan better streets.</p></div></div>
+<div class="layers" id="roadmap"><div><h3>What we’ll add to each square</h3><p class="now">Today you can walk in first person or fly through Dupont Circle. The streets are still and silent, and you can’t go inside. These are plans, built as add-on layers so finished squares don’t have to start over.</p><p class="now" data-noroad><a data-roadmap href="#">Read the full roadmap</a></p></div>
+<ul><li><b>Squares that join up</b><span>In progress</span><p>Walk from one neighborhood into the next without a loading screen.</p></li><li><b>A more realistic scene</b><span>Planned</span><p>Varied trees, worn streets, better cars, richer light and weather.</p></li><li><b>A character you can see</b><span>Planned</span><p>A walking figure and a third-person view.</p></li><li><b>Moving cars</b><span>Planned</span><p>Traffic that keeps to its lanes, obeys signals and stops for people.</p></li><li><b>Car and city sounds</b><span>Planned</span><p>Passing cars, fountains, parks and busy corners, with an easy way to mute them.</p></li><li><b>Interiors</b><span>Planned</span><p>Many buildings and spaces to step into, starting with public places such as stations and libraries.</p></li></ul></div>
+<div class="credit"><h3>Inspired by Manhattan</h3><div><p>This project exists because of <a href="https://the-manhattan-project-grok.com">The Manhattan Project</a>, the explorable 3D New York released with Grok 5. It showed that AI agents could rebuild a real city in a browser, with traffic, sound and building interiors that we don’t have yet. We wanted to find out what happens when everyone can join in.</p><p>City Commons is a separate project. It uses none of that site’s code or models, and it isn’t connected to its makers.</p></div></div>
+<div class="credit" style="margin-top:36px"><h3>Free and open</h3><div><p>Nothing here is for sale. The model is free to explore, study and build on, under open licenses: Apache 2.0 for the code and ODbL for the map data. Orpheus, a software firm in Reston, Virginia, started the project and hosts it.</p></div></div></div></section>
+<section class="end"><div class="in"><h2>Which block do you know best?</h2><p>Put it on the map.</p><div class="acts"><a class="btn" href="#map">Pick your square</a></div></div></section>
+</main>
+<footer><div class="in"><p>City data: <a href="https://opendata.dc.gov">Open Data DC</a>, CC BY 4.0. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, ODbL. Neighborhood names show the nearest city label and are approximate.</p><p>City Commons is an independent volunteer project. It isn’t affiliated with the DC government, Anthropic, or the makers of The Manhattan Project.</p></div></footer>
+<script>
+{
+// SETTINGS: fill these in when they are live. Empty values hide or switch off the matching buttons.
+const SITE = {
+  repo: 'https://github.com/OrpheusInc/city-commons',      // e.g. 'https://github.com/your-org/city-commons'
+  explore: 'explore/'    // e.g. 'explore/' once the 3D viewer is uploaded beside this page
+};
+const FALLBACK = {"updated":"2027-01-01","squares":{"0,0":{"status":"built","title":"Dupont Circle","by":"Orpheus"},"0,1":{"status":"progress","title":"18th Street link","by":"Orpheus"},"0,2":{"status":"progress","title":"Adams Morgan","by":"Orpheus"},"0,3":{"status":"progress","title":"Adams Morgan, north edge","by":"Orpheus"}}};
+const D = {"n":["16th Street Heights","Adams Morgan","American University Park","Arboretum","Barnaby Woods","Barry Farm","Bellevue","Benning","Benning Ridge","Bloomingdale","Brentwood","Brightwood","Brightwood Park","Brookland","Burleith/Hillandale","Burrville","Buzzard Point","Capitol Hill","Capitol View","Cardozo/Shaw","Carver","Cathedral Heights","Central NE","Chevy Chase","Chinatown","Cleveland Park","Colonial Village","Columbia Heights","Congress Heights","Connecticut Avenue/K Street","Crestwood","Deanwood","Douglass","Downtown","Downtown East","Dupont Circle","Dupont Park","Eastland Gardens","Eckington","Edgewood","Fairfax Village","Fairlawn","Foggy Bottom","Forest Hills","Fort Davis Park","Fort Dupont","Fort Lincoln","Fort McNair","Fort Stanton","Fort Totten","Foxhall Crescents","Foxhall Village","Friendship Heights","Garfield Heights","Gateway","George Washington University","Georgetown","Georgetown Reservoir","Glover Park","Grant Park","Greenway","Hawthorne","Hill East","Hillcrest","Hillsdale","Historic Anacostia","Howard University","Ivy City","Kalorama Heights","Kenilworth","Kingman Park","Knox Hill/Buena Vista","Lamond Riggs","Langdon","Langston","Lanier Heights","Le Droit Park","Lincoln Heights","Lincoln Park","Logan Circle/Shaw","Manor Park","Marshall Heights","Mass. Ave. Heights","Mayfair","McLean Gardens","Michigan Park","Monumental Core","Mount Pleasant","Mount Vernon Square","Mount Vernon Triangle","NE Boundary","Navy Yard","Naylor Gardens","Near Northeast","Near Southeast","North Capitol Street","North Cleveland Park","North Michigan Park","North Portal Estates","Palisades","Park View","Penn Branch","Penn Quarter","Petworth","Pleasant Hill","Pleasant Plains","Queens Chapel","Randle Highlands","River Terrace","Shepherd Park","Shipley","Skyland","South Central","Southwest Employment Area","Southwest/Waterfront","Spring Valley","Stanton Park","Stronghold","Takoma","Tenleytown","Trinidad","Truxton Circle","Twining","University Heights","Van Ness","Washington Highlands","Wesley Heights","West End","Woodland","Woodland-Normanstone","Woodley Park","Woodridge"],"c":[[0,19,35,98],[1,19,52,98],[-1,18,26,98],[0,18,175,98],[1,18,232,98],[2,18,59,98],[-2,17,17,61],[-1,17,14,26],[0,17,107,26],[1,17,234,26],[2,17,321,109],[3,17,40,109],[-3,16,61,61],[-2,16,212,61],[1,16,191,109],[2,16,465,109],[3,16,387,109],[4,16,85,118],[-4,15,71,4],[-3,15,225,4],[-2,15,182,61],[0,15,1,26],[1,15,76,109],[2,15,153,109],[3,15,382,118],[4,15,213,118],[5,15,20,118],[-5,14,107,4],[-4,14,408,4],[-3,14,460,4],[-2,14,140,4],[1,14,52,11],[2,14,188,11],[3,14,361,118],[4,14,347,118],[5,14,245,118],[6,14,68,72],[-6,13,40,23],[-5,13,378,23],[-4,13,359,23],[-3,13,464,23],[-2,13,195,4],[-1,13,3,4],[1,13,187,11],[2,13,502,11],[3,13,487,11],[4,13,455,11],[5,13,245,80],[6,13,511,72],[7,13,71,72],[-7,12,37,52],[-6,12,433,52],[-5,12,325,23],[-4,12,487,23],[-3,12,433,23],[-2,12,84,23],[0,12,4,11],[1,12,81,11],[2,12,270,11],[3,12,350,11],[4,12,767,11],[5,12,468,80],[6,12,193,72],[7,12,446,72],[8,12,119,72],[-8,11,60,52],[-7,11,338,52],[-6,11,390,52],[-5,11,468,23],[-4,11,355,23],[-3,11,141,23],[-2,11,79,23],[-1,11,7,23],[0,11,1,0],[1,11,289,0],[2,11,400,12],[3,11,392,12],[4,11,593,12],[5,11,423,80],[6,11,358,80],[7,11,402,106],[8,11,642,106],[9,11,103,106],[-9,10,109,2],[-8,10,470,52],[-7,10,396,52],[-6,10,301,52],[-5,10,270,96],[-4,10,177,96],[-3,10,138,43],[-2,10,21,43],[-1,10,11,43],[1,10,126,0],[2,10,534,0],[3,10,639,12],[4,10,818,12],[5,10,731,49],[6,10,423,49],[7,10,109,106],[8,10,494,106],[9,10,410,106],[10,10,20,85],[-10,9,85,2],[-9,9,450,2],[-8,9,508,2],[-7,9,411,119],[-6,9,104,119],[-5,9,320,96],[-4,9,152,96],[-3,9,224,43],[-2,9,147,43],[0,9,25,30,1],[1,9,202,0],[2,9,387,0],[3,9,661,12],[4,9,829,12],[5,9,525,49],[6,9,216,49],[7,9,48,49],[8,9,626,97],[9,9,677,97],[10,9,328,85],[11,9,65,85],[-10,8,204,115],[-9,8,284,2],[-8,8,571,2],[-7,8,329,119],[-6,8,318,119],[-5,8,526,96],[-4,8,162,124],[-3,8,57,43],[-2,8,67,43],[-1,8,5,30],[0,8,163,30],[1,8,498,30],[2,8,437,0],[3,8,644,103],[4,8,605,103],[5,8,374,49],[6,8,190,49],[7,8,133,104],[8,8,434,97],[9,8,412,97],[10,8,281,85],[11,8,304,85],[12,8,41,85],[-12,7,4,115],[-11,7,1,115],[-10,7,139,115],[-9,7,285,115],[-8,7,183,115],[-7,7,101,119],[-6,7,78,84],[-5,7,240,124],[-4,7,69,124],[-3,7,144,124],[-2,7,67,43],[-1,7,21,30],[0,7,241,30],[1,7,438,30],[2,7,558,103],[3,7,342,103],[4,7,762,103],[5,7,477,104],[6,7,56,104],[7,7,156,104],[8,7,188,123],[9,7,475,123],[10,7,348,85],[11,7,367,85],[12,7,352,131],[-12,6,94,99],[-11,6,83,99],[-10,6,161,115],[-9,6,144,115],[-8,6,49,115],[-7,6,158,21],[-6,6,54,84],[-5,6,315,84],[-4,6,448,25],[-3,6,361,25],[-2,6,72,25],[-1,6,22,87],[0,6,160,87],[1,6,257,87],[2,6,736,100],[3,6,595,100],[4,6,630,100],[5,6,23,100],[6,6,37,104],[7,6,94,104],[8,6,88,123],[9,6,254,123],[10,6,172,13],[11,6,344,13],[12,6,544,131],[13,6,258,131],[14,6,25,131],[-12,5,113,99],[-11,5,268,99],[-10,5,223,99],[-9,5,119,126],[-8,5,247,126],[-7,5,222,21],[-6,5,106,21],[-5,5,247,84],[-4,5,255,25],[-3,5,117,25],[-2,5,108,130],[-1,5,68,87],[0,5,800,87],[1,5,532,87],[2,5,679,27],[3,5,758,105],[4,5,675,100],[5,5,18,100],[6,5,23,117],[7,5,31,39],[8,5,122,123],[9,5,328,13],[10,5,422,13],[11,5,429,13],[12,5,485,131],[13,5,395,131],[14,5,314,131],[15,5,6,46],[-12,4,8,99],[-11,4,316,99],[-10,4,304,99],[-9,4,108,126],[-8,4,158,126],[-7,4,109,126],[-6,4,183,58],[-5,4,217,82],[-4,4,217,82],[-3,4,237,130],[-2,4,448,130],[-1,4,146,75],[0,4,302,75],[1,4,459,75],[2,4,383,27],[3,4,859,105],[4,4,491,105],[5,4,33,117],[6,4,258,117],[7,4,61,39],[8,4,595,39],[9,4,435,13],[10,4,332,13],[11,4,312,13],[12,4,301,73],[13,4,352,112],[14,4,318,112],[15,4,85,46],[-11,3,4,99],[-10,3,250,99],[-9,3,148,50],[-8,3,143,50],[-7,3,18,58],[-6,3,372,58],[-5,3,300,82],[-4,3,82,82],[-3,3,126,129],[-2,3,80,130],[-1,3,180,75],[0,3,557,75],[1,3,261,75],[2,3,363,27],[3,3,512,66],[4,3,72,66],[5,3,86,66],[6,3,363,117],[7,3,430,39],[8,3,184,39],[9,3,279,10],[10,3,238,10],[11,3,355,73],[12,3,285,73],[13,3,225,112],[14,3,391,112],[15,3,338,46],[16,3,225,46],[-10,2,55,50],[-9,2,257,50],[-8,2,105,50],[-7,2,40,51],[-6,2,390,58],[-5,2,464,58],[-4,2,30,129],[-3,2,74,129],[-2,2,130,68],[-1,2,246,68],[0,2,436,1],[1,2,449,1],[2,2,447,19],[3,2,492,19],[4,2,188,76],[5,2,690,9],[6,2,645,9],[7,2,657,38],[8,2,69,38],[9,2,77,10],[10,2,369,10],[11,2,194,10],[12,2,61,3],[13,2,69,54],[14,2,60,54],[15,2,35,46],[16,2,7,46],[18,2,1,69],[-10,1,1,50],[-9,1,65,57],[-8,1,185,51],[-7,1,205,51],[-6,1,238,14],[-5,1,789,14],[-4,1,423,56],[-3,1,141,56],[-2,1,162,68],[-1,1,405,68],[0,1,537,35],[1,1,599,35],[2,1,658,19],[3,1,631,19],[4,1,614,76],[5,1,782,76],[6,1,785,9],[7,1,375,38],[8,1,45,38],[9,1,52,67],[10,1,235,10],[11,1,34,3],[12,1,172,3],[13,1,44,3],[14,1,6,54],[15,1,4,54],[18,1,79,69],[19,1,12,69],[-9,0,4,57],[-8,0,159,57],[-7,0,462,51],[-6,0,109,14],[-5,0,194,14],[-4,0,816,56],[-3,0,623,56],[-2,0,402,127],[-1,0,264,127],[0,0,328,35],[1,0,430,35],[2,0,448,79],[3,0,491,79],[4,0,555,79],[5,0,573,121],[6,0,486,121],[7,0,68,38],[8,0,120,67],[9,0,69,67],[10,0,430,120],[11,0,64,120],[12,0,2,3],[13,0,4,3],[14,0,2,3],[15,0,1,83],[17,0,6,37],[18,0,302,69],[19,0,211,69],[20,0,40,31],[-8,-1,1,57],[-7,-1,100,57],[-6,-1,13,51],[-5,-1,149,56],[-4,-1,565,56],[-3,-1,511,56],[-2,-1,227,127],[-1,-1,132,127],[0,-1,112,29],[1,-1,115,29],[2,-1,86,33],[3,-1,258,88],[4,-1,297,88],[5,-1,327,89],[6,-1,159,95],[7,-1,295,93],[8,-1,633,93],[9,-1,489,67],[10,-1,791,120],[11,-1,708,20],[12,-1,214,20],[13,-1,3,74],[16,-1,89,83],[17,-1,222,37],[18,-1,257,37],[19,-1,466,31],[20,-1,389,31],[21,-1,28,15],[-3,-2,18,42],[-2,-2,235,42],[-1,-2,102,55],[0,-2,67,29],[1,-2,81,29],[2,-2,73,33],[3,-2,54,33],[4,-2,189,24],[5,-2,53,89],[6,-2,84,95],[7,-2,368,93],[8,-2,701,93],[9,-2,874,116],[10,-2,679,20],[11,-2,269,20],[12,-2,409,74],[13,-2,9,74],[14,-2,2,74],[15,-2,33,83],[16,-2,317,83],[17,-2,172,22],[18,-2,363,22],[19,-2,414,31],[20,-2,546,15],[21,-2,441,15],[22,-2,50,15],[-4,-3,7,42],[-3,-3,1,42],[-2,-3,19,42],[-1,-3,102,55],[0,-3,45,55],[1,-3,44,29,1],[2,-3,49,33],[3,-3,72,102],[4,-3,69,102],[5,-3,52,34],[6,-3,32,34],[7,-3,504,93],[8,-3,959,116],[9,-3,866,116],[10,-3,905,70],[11,-3,782,70],[12,-3,712,70],[13,-3,64,74],[14,-3,8,108,1],[15,-3,373,108],[16,-3,69,7],[17,-3,83,22],[18,-3,526,22],[19,-3,379,77],[20,-3,197,77],[21,-3,216,59],[22,-3,273,90],[23,-3,57,90],[-3,-4,1,42],[-2,-4,2,42],[-1,-4,24,42],[0,-4,34,86,1],[1,-4,18,86,1],[2,-4,15,102,1],[3,-4,19,102],[4,-4,38,102],[5,-4,20,34,1],[6,-4,24,34,1],[7,-4,394,116],[8,-4,790,116],[9,-4,857,116],[10,-4,920,78],[11,-4,405,70],[12,-4,84,70],[13,-4,6,70],[14,-4,210,108],[15,-4,601,108],[16,-4,495,7],[17,-4,241,7],[18,-4,263,22],[19,-4,407,77],[20,-4,387,18],[21,-4,473,59],[22,-4,191,59],[23,-4,145,90],[-2,-5,1,42],[-1,-5,16,86,1],[0,-5,17,86,1],[1,-5,3,86],[2,-5,20,86],[3,-5,56,113],[4,-5,23,113],[5,-5,22,113,1],[6,-5,28,17,1],[7,-5,366,17],[8,-5,758,17],[9,-5,1050,78],[10,-5,768,78],[11,-5,804,62],[12,-5,18,62],[13,-5,1,60],[14,-5,14,60],[15,-5,318,60],[16,-5,261,45],[17,-5,336,45],[18,-5,250,8],[19,-5,424,81],[20,-5,428,18],[21,-5,621,18],[22,-5,258,59],[-1,-6,1,86],[0,-6,18,86],[1,-6,1,86],[2,-6,17,86],[3,-6,70,113],[4,-6,236,113],[5,-6,140,113],[6,-6,159,94],[7,-6,557,17],[8,-6,741,17],[9,-6,687,78],[10,-6,729,62],[11,-6,590,62],[12,-6,23,62],[13,-6,3,60,1],[14,-6,111,60],[15,-6,140,60],[16,-6,86,45],[17,-6,269,45],[18,-6,369,8],[19,-6,172,8],[20,-6,453,81],[21,-6,259,81],[-1,-7,2,86],[1,-7,8,86],[2,-7,36,86],[3,-7,30,114],[4,-7,97,114],[5,-7,111,114],[6,-7,84,94],[7,-7,270,94],[8,-7,189,94],[9,-7,274,91],[10,-7,442,62],[11,-7,103,62],[12,-7,10,62],[13,-7,102,122],[14,-7,382,122],[15,-7,28,122],[16,-7,1,45],[17,-7,199,8],[18,-7,435,8],[19,-7,450,8],[20,-7,170,81],[-1,-8,5,86],[0,-8,1,86],[2,-8,3,86,1],[3,-8,16,114],[4,-8,71,114],[5,-8,286,114],[6,-8,329,16],[7,-8,28,91],[8,-8,32,91],[9,-8,40,91],[10,-8,7,41],[11,-8,155,41],[12,-8,306,41],[13,-8,319,36],[14,-8,313,36],[15,-8,239,122],[16,-8,101,101],[17,-8,4,44],[18,-8,133,44],[19,-8,196,8],[3,-9,3,47],[4,-9,21,47],[5,-9,82,16],[6,-9,43,16],[7,-9,4,91],[8,-9,5,91],[9,-9,9,91],[10,-9,313,65],[11,-9,512,41],[12,-9,527,41],[13,-9,301,107],[14,-9,192,107],[15,-9,311,101],[16,-9,231,101],[17,-9,517,44],[18,-9,278,44],[3,-10,2,47],[4,-10,3,47],[5,-10,21,47],[6,-10,9,16],[7,-10,22,5],[8,-10,31,5],[9,-10,200,65],[10,-10,434,65],[11,-10,366,65],[12,-10,203,111],[13,-10,124,107],[14,-10,228,63],[15,-10,223,63],[16,-10,337,40],[17,-10,322,44],[3,-11,1,47],[5,-11,10,47,1],[6,-11,20,16],[7,-11,27,5],[8,-11,101,5],[9,-11,367,64],[10,-11,385,65],[11,-11,106,48],[12,-11,187,111],[13,-11,139,111],[14,-11,289,63],[15,-11,345,63],[16,-11,149,40],[5,-12,22,47],[6,-12,27,5],[7,-12,14,5],[8,-12,78,5],[9,-12,183,64],[10,-12,281,48],[11,-12,185,48],[12,-12,103,128],[13,-12,185,71],[14,-12,184,92],[15,-12,98,92],[2,-13,1,47],[4,-13,7,47],[5,-13,21,5],[6,-13,63,5,1],[7,-13,57,5],[8,-13,48,5],[9,-13,21,64],[10,-13,118,32],[11,-13,333,32],[12,-13,266,53],[13,-13,184,71],[14,-13,50,71],[4,-14,152,28],[5,-14,81,28],[6,-14,32,28],[7,-14,339,28],[8,-14,318,28],[9,-14,78,28],[10,-14,158,32],[11,-14,272,32],[12,-14,359,110],[13,-14,194,110],[4,-15,199,28],[5,-15,41,28],[6,-15,45,28],[7,-15,289,28],[8,-15,347,28],[9,-15,425,28],[10,-15,140,32],[11,-15,157,32],[12,-15,87,110],[4,-16,207,6],[5,-16,53,6],[6,-16,53,28],[7,-16,206,28],[8,-16,157,28],[9,-16,127,28],[10,-16,43,28],[11,-16,1,32],[3,-17,34,6],[4,-17,170,6],[5,-17,87,6],[6,-17,270,6],[7,-17,208,125],[8,-17,165,125],[9,-17,364,125],[10,-17,219,125],[3,-18,39,6],[4,-18,184,6],[5,-18,138,6],[6,-18,370,6],[7,-18,141,6],[8,-18,271,125],[9,-18,171,125],[3,-19,27,6],[4,-19,141,6],[5,-19,65,6],[6,-19,319,6],[7,-19,94,6],[8,-19,241,125],[3,-20,79,6],[4,-20,73,6],[5,-20,57,6],[6,-20,113,6],[7,-20,98,6,1],[3,-21,50,6],[4,-21,54,6],[5,-21,41,6],[6,-21,7,6],[3,-22,25,6],[4,-22,16,6,1],[5,-22,11,6],[1,-24,3,6]]};
+const $ = i => document.getElementById(i), S = 15, X0 = -12, Y1 = 19, LA = 38.9097, LO = -77.0434, MY = 111132, MX = 111320 * Math.cos(LA * Math.PI / 180);
+let st = FALLBACK.squares, cur = '0,0', easy = false, hood = '';
+const by = new Map(D.c.map(c => [c[0] + ',' + c[1], c]));
+const two = n => String(Math.abs(n)).padStart(2, '0');
+const id = c => `DC-${c[0] < 0 ? 'W' : 'E'}${two(c[0])}-${c[1] < 0 ? 'S' : 'N'}${two(c[1])}`;
+const stat = k => st[k]?.status === 'built' ? 'built' : st[k]?.status === 'progress' ? 'progress' : 'open';
+const box = c => ({ w: LO + (c[0] * 500 - 250) / MX, s: LA + (c[1] * 500 - 250) / MY, e: LO + (c[0] * 500 + 250) / MX, n: LA + (c[1] * 500 + 250) / MY });
+const fx = v => v.toFixed(5);
+const shade = c => { const s = stat(c[0] + ',' + c[1]); return s === 'built' ? '#00633f' : s === 'progress' ? '#ffc42e' : c[2] < 50 ? '#edd8cf' : c[2] < 300 ? '#d9a08c' : '#b9634b' };
+const shown = c => (!easy || c[2] < 50 && stat(c[0] + ',' + c[1]) === 'open') && (!hood || D.n[c[3]].toLowerCase().includes(hood));
+function draw() {
+  const c = by.get(cur);
+  $('grid').innerHTML = D.c.map(c => `<rect x="${(c[0] - X0) * S + 1}" y="${(Y1 - c[1]) * S + 1}" width="13" height="13" rx="2" fill="${shade(c)}"${shown(c) ? '' : ' class="dim"'}/>`).join('') +
+    `<rect x="${(c[0] - X0) * S - 1.5}" y="${(Y1 - c[1]) * S - 1.5}" width="18" height="18" rx="4" fill="none" stroke="#16211c" stroke-width="3"/>`;
+  const n = { built: 0, progress: 0, open: 0 }; D.c.forEach(c => n[stat(c[0] + ',' + c[1])]++);
+  $('nb').textContent = n.built; $('np').textContent = n.progress; $('no').textContent = n.open;
+}
+const brief = c => { const b = box(c); return `/goal Build one City Commons square from this project, working without my input.
+
+Square ${id(c)}, near ${D.n[c[3]]}, Washington, DC. West ${fx(b.w)}, south ${fx(b.s)}, east ${fx(b.e)}, north ${fx(b.n)}. About ${c[2]} structures.${c[4] ? ' The city data is missing most building heights here. Estimate them from licensed photographs or nearby buildings, and mark each one as estimated.' : ''}
+
+Read CONTRIBUTING.md, SQUARE-BRIEF.md and contracts/ in full first. SQUARE-BRIEF.md is the source of truth. BRIEF.md describes the original Dupont Circle build and is background only. The code still assumes Dupont Circle in places, including landmarks, plaza, trees, props, collision, materials, cameras and menus. Find and remove those assumptions first. Keep the shared origin -77.0434, 38.9097.
+
+Done means all of these are shown in this conversation from the final state:
+1. npm run build exits 0 and opens this square, not Dupont Circle.
+2. A new command, npm run verify:square, exits 0 and prints the measured value, limit and PASS for every Bronze check in SQUARE-BRIEF.md that applies. For a check that cannot run yet, such as an edge with no finished neighbor, print NOT TESTED and the reason.
+3. squares/${id(c)}/ holds everything listed under "What to hand in" in SQUARE-BRIEF.md.
+4. REPORT.md there lists known faults and every place where the instructions were missing, wrong or assumed Dupont Circle.
+5. All work is committed locally.
+
+Use openly licensed sources only, and credit each one. No Google, Apple or Bing imagery. Never loosen, skip or hard-code a check. Do not push, publish, buy anything or create accounts. After every turn, print the checks still failing.
+
+Or stop after 80 subagents. Then commit the best working version and print an honest REPORT.md.` };
+function pick(k, say) {
+  const c = by.get(k); if (!c) return; cur = k; draw();
+  const s = stat(k), r = st[k] || {}, b = box(c); $('card').className = 'card ' + s;
+  $('cs').textContent = s === 'built' ? 'Built' : s === 'progress' ? 'In progress' : 'Open';
+  $('ct').textContent = r.title || D.n[c[3]]; $('cid').textContent = id(c); $('cn').textContent = c[2].toLocaleString('en-US');
+  $('cb').textContent = `${fx(b.s)}, ${fx(b.w)} to ${fx(b.n)}, ${fx(b.e)}`;
+  $('cm').textContent = s === 'built' ? `Built by ${r.by || 'a volunteer'}.` : s === 'progress' ? `${r.by || 'A volunteer'} is working on this one.` : c[4] ? 'The city data is missing most building heights here, so this one takes extra research.' : c[2] < 50 ? 'A small square, and a good first one.' : c[2] < 300 ? 'A medium square.' : 'A dense square. Expect a longer build.';
+  const a = $('ca'); a.replaceChildren(); $('msg').textContent = say || '';
+  const add = (t, cls, href, fn) => { const e = document.createElement(href ? 'a' : 'button'); e.className = 'btn ' + cls; e.textContent = t; if (href) e.href = href; if (fn) e.onclick = fn; a.append(e); return e };
+  if (s === 'open') {
+    if (SITE.repo) add('Claim this square', '', `${SITE.repo}/issues/new?template=claim-square.yml&title=${encodeURIComponent('Claim ' + id(c) + ' (' + D.n[c[3]] + ')')}&square=${id(c)}`);
+    else { const e = add('Claims open soon', ''); e.setAttribute('aria-disabled', 'true'); e.onclick = () => $('msg').textContent = 'You’ll be able to claim squares when the GitHub project goes public.' }
+    add('Copy build instructions', 'alt', '', async () => { try { await navigator.clipboard.writeText(brief(c)); $('msg').textContent = 'Copied. Download the project from GitHub, open Claude Code in its folder, and paste this in.' } catch { $('msg').textContent = 'Your browser blocked copying. Try again in another browser.' } });
+  } else if (s === 'built' && SITE.explore) add('Walk through it', '', SITE.explore);
+}
+const at = e => { const r = $('grid').getBoundingClientRect(); return [Math.floor((e.clientX - r.left) / r.width * 540 / S) + X0, Y1 - Math.floor((e.clientY - r.top) / r.height * 660 / S)] };
+$('grid').addEventListener('click', e => { const [x, y] = at(e); pick(x + ',' + y) });
+$('grid').addEventListener('keydown', e => { const d = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, 1], ArrowDown: [0, -1] }[e.key]; if (!d) return; e.preventDefault(); let [x, y] = cur.split(',').map(Number); for (let i = 0; i < 44; i++) { x += d[0]; y += d[1]; if (by.has(x + ',' + y)) return pick(x + ',' + y) } });
+$('hoods').innerHTML = [...new Set(D.c.map(c => D.n[c[3]]))].sort().map(n => `<option value="${n}">`).join('');
+$('q').addEventListener('input', () => { hood = $('q').value.trim().toLowerCase(); const m = hood ? D.c.filter(c => D.n[c[3]].toLowerCase().includes(hood)) : []; m.sort((a, b) => (D.n[b[3]].toLowerCase() === hood) - (D.n[a[3]].toLowerCase() === hood)); if (hood && !m.length) { hood = ''; draw(); $('msg').textContent = 'No neighborhood matches that name.'; return } const t = m.find(c => stat(c[0] + ',' + c[1]) === 'open') || m[0]; t ? pick(t[0] + ',' + t[1]) : draw() });
+$('easy').onclick = () => { easy = !easy; $('easy').setAttribute('aria-pressed', easy); draw() };
+$('any').onclick = () => { const o = D.c.filter(c => shown(c) && stat(c[0] + ',' + c[1]) === 'open' && c[2] >= 5 && !c[4]); if (!o.length) return; const c = o[Math.floor(Math.random() * o.length)]; pick(c[0] + ',' + c[1]); if (innerWidth < 861) $('card').scrollIntoView({ block: 'center' }) };
+const reel = $('reel'), go = d => reel.scrollBy({ left: d * (reel.firstElementChild.offsetWidth + 14), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+$('prev').onclick = () => go(-1); $('nextb').onclick = () => go(1);
+reel.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); go(e.key === 'ArrowRight' ? 1 : -1) } });
+document.querySelectorAll('[data-repo]').forEach(a => { if (SITE.repo) { a.href = SITE.repo; a.hidden = false } });
+document.querySelectorAll('[data-roadmap]').forEach(a => { if (SITE.repo) a.href = SITE.repo + '/blob/main/ROADMAP.md'; else a.hidden = true });
+document.querySelectorAll('[data-explore]').forEach(a => { if (SITE.explore) { a.href = SITE.explore; a.hidden = false; document.querySelector('[data-noexplore]').hidden = true } });
+const first = () => D.c.find(c => D.n[c[3]] === 'Petworth' && stat(c[0] + ',' + c[1]) === 'open');
+pick(first()[0] + ',' + first()[1]);
+fetch('status.json', { cache: 'no-cache' }).then(r => r.json()).then(j => { if (j.squares) { st = j.squares; pick(cur) } }).catch(() => {});
+}
+</script>
+</body>
+</html>
