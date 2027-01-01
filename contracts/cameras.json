@@ -1,0 +1,322 @@
+[
+ {
+  "id": "fountain-1",
+  "group": "landmark",
+  "title": "Dupont Circle fountain from the south",
+  "pos": [
+   4,
+   0.86,
+   22
+  ],
+  "look": [
+   -3.75,
+   2.48,
+   5.3
+  ],
+  "fov": 50
+ },
+ {
+  "id": "fountain-2",
+  "group": "landmark",
+  "title": "Dupont Circle fountain, close",
+  "pos": [
+   -13.5,
+   1.23,
+   0.5
+  ],
+  "look": [
+   -3.75,
+   2.58,
+   5.3
+  ],
+  "fov": 55
+ },
+ {
+  "id": "patterson-1",
+  "group": "landmark",
+  "title": "Patterson Mansion from the park edge",
+  "pos": [
+   47,
+   0.3,
+   -3
+  ],
+  "look": [
+   83,
+   8.19,
+   -20
+  ],
+  "fov": 58
+ },
+ {
+  "id": "patterson-2",
+  "group": "landmark",
+  "title": "Patterson Mansion from P Street",
+  "pos": [
+   107,
+   -0.62,
+   12.3
+  ],
+  "look": [
+   84,
+   8.64,
+   -18
+  ],
+  "fov": 65
+ },
+ {
+  "id": "dupont-building-1",
+  "group": "landmark",
+  "title": "Dupont Circle Building from the circle",
+  "pos": [
+   1,
+   0.63,
+   52
+  ],
+  "look": [
+   21,
+   16.65,
+   118
+  ],
+  "fov": 58
+ },
+ {
+  "id": "dupont-building-2",
+  "group": "landmark",
+  "title": "Dupont Circle Building from Connecticut Avenue",
+  "pos": [
+   60,
+   -0.75,
+   106.5
+  ],
+  "look": [
+   24,
+   12.39,
+   130
+  ],
+  "fov": 70
+ },
+ {
+  "id": "whittemore-1",
+  "group": "landmark",
+  "title": "Whittemore House from New Hampshire Avenue",
+  "pos": [
+   95,
+   0.14,
+   -113
+  ],
+  "look": [
+   66,
+   5.61,
+   -137
+  ],
+  "fov": 55
+ },
+ {
+  "id": "whittemore-2",
+  "group": "landmark",
+  "title": "Whittemore House from Q Street",
+  "pos": [
+   99.5,
+   -0.06,
+   -151.5
+  ],
+  "look": [
+   68,
+   5.45,
+   -140
+  ],
+  "fov": 55
+ },
+ {
+  "id": "metro-q-1",
+  "group": "landmark",
+  "title": "Q Street Metro entrance",
+  "pos": [
+   -121,
+   1.37,
+   -150
+  ],
+  "look": [
+   -105,
+   -1,
+   -138
+  ],
+  "fov": 60
+ },
+ {
+  "id": "metro-q-2",
+  "group": "landmark",
+  "title": "Q Street Metro entrance from the south",
+  "pos": [
+   -103,
+   1.64,
+   -118
+  ],
+  "look": [
+   -106,
+   0,
+   -140
+  ],
+  "fov": 62
+ },
+ {
+  "id": "street-q",
+  "group": "street",
+  "title": "Q Street, northwest tile, looking west",
+  "pos": [
+   -145.5,
+   1.07,
+   -153.3
+  ],
+  "look": [
+   -215,
+   3.75,
+   -174
+  ],
+  "fov": 60
+ },
+ {
+  "id": "street-p",
+  "group": "street",
+  "title": "P Street looking west",
+  "pos": [
+   -139,
+   -0.04,
+   11.2
+  ],
+  "look": [
+   -230,
+   6,
+   10
+  ],
+  "fov": 60
+ },
+ {
+  "id": "street-mass",
+  "group": "street",
+  "title": "Massachusetts Avenue looking west",
+  "pos": [
+   -128,
+   0.54,
+   -49
+  ],
+  "look": [
+   -210,
+   4.57,
+   -93
+  ],
+  "fov": 60
+ },
+ {
+  "id": "street-conn",
+  "group": "street",
+  "title": "Connecticut Avenue storefronts north of the circle",
+  "pos": [
+   -49.6,
+   1.52,
+   -131
+  ],
+  "look": [
+   -82,
+   4.75,
+   -92
+  ],
+  "fov": 62
+ },
+ {
+  "id": "street-nh",
+  "group": "street",
+  "title": "New Hampshire Avenue looking northeast",
+  "pos": [
+   62,
+   0.23,
+   -82
+  ],
+  "look": [
+   120,
+   6.27,
+   -130
+  ],
+  "fov": 60
+ },
+ {
+  "id": "street-19",
+  "group": "street",
+  "title": "19th Street rowhouses, looking north",
+  "pos": [
+   -9,
+   1.15,
+   -176
+  ],
+  "look": [
+   -33,
+   5.91,
+   -222
+  ],
+  "fov": 60
+ },
+ {
+  "id": "circle-1",
+  "group": "circle",
+  "title": "Inside the circle, looking northeast",
+  "pos": [
+   -38,
+   0.98,
+   36
+  ],
+  "look": [
+   30,
+   5.8,
+   -40
+  ],
+  "fov": 62
+ },
+ {
+  "id": "circle-2",
+  "group": "circle",
+  "title": "The circle road and park from the west",
+  "pos": [
+   -72,
+   1.06,
+   -12
+  ],
+  "look": [
+   0,
+   4.88,
+   8
+  ],
+  "fov": 62
+ },
+ {
+  "id": "air-1",
+  "group": "air",
+  "title": "Dupont Circle from the south",
+  "pos": [
+   10,
+   120,
+   235
+  ],
+  "look": [
+   -4,
+   0,
+   0
+  ],
+  "fov": 50
+ },
+ {
+  "id": "air-2",
+  "group": "air",
+  "title": "Dupont Circle from the northeast",
+  "pos": [
+   190,
+   95,
+   -190
+  ],
+  "look": [
+   -20,
+   0,
+   10
+  ],
+  "fov": 50
+ }
+]

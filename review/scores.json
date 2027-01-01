@@ -1,0 +1,286 @@
+{
+ "commit": "820660430bcb2602f34915b2fdf6d27e2337c86c",
+ "sceneHash": "b0c4588f53bd3019",
+ "views": {
+  "fountain-1": {
+   "scores": [
+    {
+     "reviewer": "Landmarks A",
+     "score": 4.0,
+     "reason": "4.** It is almost the same composition as photo dupont-circle-fountain-1: bowl, Sea figure, inscription, steps with cheek walls and cobble apron all match. Confirmed: 1. The tree ring behind (x 0-620 and 780-1440, y 220-540) has dense, rounded crowns of similar height and leaf texture. The photos show looser, more irregular trees. Fix: vary species, height and outline, and open gaps in the crowns. 2. The two water falls (x 635 and 825, y 320-545) read as thin white cords. The photos show a broader sheet breaking into droplets. Fix: start wider at the lip, then break up into spray with splash at the base. 3. The sculpture (x 700-755, y 390-525) is right in pose, but the face and folds are soft. Fix: sharper relief or a stronger normal map, and deeper shading in the recesses. 4. The paving in the foreground is clean and even, with little of the staining and wear in the photos. Fix: broader tonal variation and stains. Suspected: the pale, blotchy ground-floor wall on the right-hand building (x 1230-1440, y 510-545) looks unfinished."
+    },
+    {
+     "reviewer": "Landmarks B",
+     "score": 4.0,
+     "reason": "4 **Reason:** The bowl, draped figure with the boat, inscription, sloped setts and cheek-walled steps match the near-identical photo (dupont-circle-fountain-1), but the trees and water look computer-made. **Confirmed, worst first** 1. Tree belt, whole middle band: the crowns are dense, rounded and much alike, with a small stamped leaf texture. The photos show irregular, more open crowns of different heights. Fix: vary species, height and outline, and open more sky gaps. 2. Falls at both sides of the bowl: they are thin white ropes. The photos show a broader sheet breaking into droplets. Fix: a clearer sheet at the lip, breaking into spray lower down. 3. Sett panels either side of the steps: they are mottled with dark and greenish patches. The photos show paler, more even grey setts with crisp joints. Fix: lighten them and reduce the large blotches. 4. Foreground paving: the slabs look big and evenly speckled, with abrupt dark single slabs. Fix: less contrast between slabs. **Suspected** - Far right, base of the curved cream building: a blank stone wall sits behind the trees. The photo hints at a lighter, glazed ground floor with a canopy, but trees hide most of it."
+    }
+   ]
+  },
+  "fountain-2": {
+   "scores": [
+    {
+     "reviewer": "Landmarks A",
+     "score": 4.0,
+     "reason": "4.** The bowl, spouts, egg-and-dart rim, wave band, Stars figure with globe, lettering and green water are all specific to this fountain. Confirmed: 1. The near fall (x 625-690, y 235-640) is opaque, ropy white strands. The photos show clear, glassy water breaking into drops. Fix: more transparency, finer breakup and droplets. 2. The figure (x 735-795, y 365-575) has simplified face, hair and hands compared with the close-up photos. Fix: more sculpted detail in the head, raised arm and drapery. 3. The tree crowns are heavy and leafy to the same degree, and merge into a wall at left (x 0-620). Fix: as for fountain-1. 4. The pool surface is murky, with a smeared pattern and little splash where the water lands (x 660 and 895, y 610-640). Fix: clearer ripples and foam rings. Suspected: the upper terrace (y 640-830) looks flatter and lighter than the darker, worn surface in the photos. Wet weather in those photos may explain it."
+    },
+    {
+     "reviewer": "Landmarks B",
+     "score": 4.0,
+     "reason": "4 **Reason:** The figure with the globe, panelled pier, egg-and-dart rim, green pool and lettering are all specific to this fountain, but the nearest waterfall and the carving do not hold up this close. **Confirmed, worst first** 1. Near fall, left of the stem: opaque white strings with hard edges. Photo 5 and fountain-dupont-circle show clear, glassy water with separate drops. Fix: more transparency, finer breakup and a softer splash. 2. Figure on the stem: the face, hair and drapery are softened and merge together. The close-up photos show deep undercutting and crisp folds. Fix: stronger relief or normal detail and darker recesses. 3. Trees behind: same uniform crowns as fountain-1. Same fix. 4. Spout at the top left of the bowl: the cheeks read as square blocks. The photos show rounded, scrolled ends. Fix: round the cheek profile. 5. Platform around the pool: blotchy grey with little real surface detail. Fix: a finer aggregate texture and subtler stains. **Suspected** - The marble veining on the bowl and pool wall looks like broad diagonal streaks, stronger than in most of the photos. Light and wetness could explain some of this."
+    }
+   ]
+  },
+  "patterson-1": {
+   "scores": [
+    {
+     "reviewer": "Landmarks A",
+     "score": 4.0,
+     "reason": "4.** This is a strong likeness: splayed wings, recessed loggia with paired columns, balustrade, garlands, green copper edge, chimneys, blue side door and bellied window grilles. Confirmed: 1. The garlands, pediments and drops (x 335-650, y 290-530) look thick and soft, like applied moulding. The photos show finer, crisper carving. Fix: higher-resolution relief with tighter shadows. 2. The foreground road (y 690-900) is a large, nearly blank grey area. Fix: patches, seams, oil marks and wear. 3. The brick office block at left (x 0-400) has very even brick and near-black recessed bays, so it looks flatter than in the photos. Fix: more brick variation, visible interiors and frame depth. 4. The small street trees (x 430-630 and 870-965, y 490-650) are rounded and simplified. Fix: looser branching and outline. Suspected: the oval planted island in front of the door is not clearly readable as an oval from here. The hedge at x 820-1040 may be it."
+    },
+    {
+     "reviewer": "Landmarks B",
+     "score": 4.5,
+     "reason": "4.5 **Reason:** The best of the set. The splayed wings, loggia with paired columns, balustrade, cartouche, swags, bellied grilles, green copper edge and chimneys all agree with the photos, with only small material faults. **Confirmed, worst first** 1. Swags, drops and pediments on the left wing: slightly puffy and soft. The photos show finer, sharper terracotta work. Fix: crisper relief with thinner shadows. 2. Chimneys: greyer and flatter than the weathered cream masonry in the photos. Fix: warm the colour and add uneven weathering. 3. Lower foreground: a large, nearly empty and evenly grey road takes up about a quarter of the picture. Fix: more patching, wear and tyre tone. 4. Street trees in front of the left wing and by the entrance: small, tidy, ball-shaped crowns. The photos show looser, more upright trees. Fix: a more irregular outline. **Suspected** - The planted island in front of the door looks reduced, or merged with the right-hand hedge. The photos show a distinct oval bed, but the low camera could be hiding it."
+    }
+   ]
+  },
+  "patterson-2": {
+   "scores": [
+    {
+     "reviewer": "Landmarks A",
+     "score": 4.0,
+     "reason": "4.** The P Street side of the mansion and the white annex with splayed window reveals match the photos in form and relationship. Confirmed: 1. The annex (x 825-1400) fills much of the frame and looks plain: clean white panels with thin drawn joints and little material character. Fix: slight panel-to-panel tone change, real joint depth and edge weathering. 2. The mansion's carving is soft here too (x 550-755, y 300-520). Fix: as for patterson-1. 3. The street trees (x 445-625, and the small one at x 780-850) are compact, lollipop-like shapes. Fix: more natural crowns. 4. The road is broad and plain, with a large flat shadow across the lower half. Fix: surface detail, and more light breaking through the shadow. Suspected: the annex ground floor, entrance canopy and exact bay spacing. The only street-side photo shows it under construction, and the finished-state photos show it from the circle side."
+    },
+    {
+     "reviewer": "Landmarks B",
+     "score": 4.0,
+     "reason": "4 **Reason:** The P Street side of the mansion and its pale annex are convincingly placed, but the annex fills much of the frame and is very plain. **Confirmed, worst first** 1. Annex facade, right half: smooth, almost textureless white panels with very even joints. They look like a clean model beside the detailed mansion. Fix: slight panel tone changes, edge dirt and real joint depth. 2. Young tree at the joint between the mansion and annex: a small lollipop crown on a thin stem. Fix: a natural branching crown. 3. Lower left foreground: a large, heavy black shadow flattens the road. Fix: lift the shadow fill light and break up the edge. 4. Trees across the circle, left: repeated rounded masses. Same fix as the fountain views. **Suspected** - The annex window rhythm and entrance canopy look plausible. The photos show this front only as a bare frame under construction, or obliquely from the circle, so I cannot confirm the bay count, ground floor or canopy. - The renovation photo shows a large mature tree in front of this side. It may since have been removed."
+    }
+   ]
+  },
+  "dupont-building-1": {
+   "scores": [
+    {
+     "reviewer": "Landmarks A",
+     "score": 4.0,
+     "reason": "4.** The narrow prow is unmistakable: striped brick, stone centre bay, green spandrels, carved figures, stepped top, and the 1350 sign with the round red sign below it. Confirmed: 1. The Metro canopy at the right of the prow (x 820-955, y 605-665) reads as a clear, bluish glass dome. The photos (view-of-dupont-circle-building, dupont-circle-fountain-closer) show a paler, more solid-looking arched roof. Fix: a lower, sweeping profile with a whiter, less transparent skin. 2. The foreground tree (x 1215-1360) and its overhanging leaves look coarse, with leaf clumps hanging as cut-out patches (x 670-1120, y 0-220). Fix: finer twigs and leaf clusters. 3. The street trees flanking the prow (x 555-695 and 1090-1235) are rounded and uniform. Fix: more open forms. Suspected: the beige office block at left (x 0-340) and the buildings far down both avenues look generic. The supplied photos do not show them well enough to check."
+    },
+    {
+     "reviewer": "Landmarks B",
+     "score": 4.0,
+     "reason": "4 **Reason:** The narrow prow is unmistakable, with its stone centre strip, banded corners, carved panels, notched top and 1350 sign, but colour and foreground weaken it. **Confirmed, worst first** 1. Prow centre strip: the spandrels between the windows are pale grey-green and fade into the stone. The colour photo shows clearly darker green panels. Fix: darken and saturate them. 2. Prow brick: fairly even orange-red. The photo shows a deeper red-brown on the shaded prow with more variation. Fix: deepen the colour and vary it brick by brick. 3. Right foreground: the large trunk has a coarse, repeating bark pattern and draws the eye from the landmark. Fix: better bark, less contrast. 4. Overhanging leaves, top centre and top left: flat clumps with cut-out edges. Fix: finer leaf clusters with varied angles. 5. Office buildings at left: clean, flat walls with repeated windows. Fix: a little more window depth and weathering. **Suspected** - The Metro canopy to the right of the prow looks a little large and close. The photo shows only its edge, so I cannot verify the scale."
+    }
+   ]
+  },
+  "dupont-building-2": {
+   "scores": [
+    {
+     "reviewer": "Landmarks A",
+     "score": 4.0,
+     "reason": "4.** The long Connecticut Avenue front is convincing: triple window bays with carved spandrels, figure band, roof frame, central penthouse with antennas, and the 1350 entrance. Confirmed: 1. The shopfronts (x 455-1255, y 580-660) use generic signs such as \"Flowers\" and \"Books\", with flat, dim interiors. Fix: deeper displays, more frame detail and varied lighting. 2. The facade is very regular and evenly toned, so brick and stone look clean and slightly flat. Fix: more brick variation, and staining below sills and bands. 3. The street trees (x 605-860 and 1165-1440) have dense, rounded crowns. Fix: as above. 4. The foreground pavement and kerb (y 750-900) are plain. Fix: more wear and joints. Suspected: the dark patch on the road near the lamp base (x 420-605, y 803-818) looks detached from any object. It may be the lamp-head or banner shadow."
+    },
+    {
+     "reviewer": "Landmarks B",
+     "score": 4.0,
+     "reason": "4 **Reason:** The long facade has the right order of stone base, grouped vertical bays, carved band, tall top windows, roof rail and stepped penthouse, but it reads flatter than the real building. **Confirmed, worst first** 1. Whole brick facade: windows, piers and spandrels have little depth, so the wall looks partly printed. The colour photo shows strong relief in raking light. Fix: deeper window reveals and projecting piers. 2. Brick colour: dull, even brown-red. The photo shows warmer, more varied brick. Fix: more warmth and variation. 3. Windows: scattered bright and dark panes look random. Fix: more consistent reflections, with variety coming from blinds. 4. Foot of the lamp post, lower left: a dark shadow strip lies on the road, visibly detached from the post. Fix: check the shadow casting and contact at the kerb wall. 5. Shopfronts behind the railing: simple boxes with generic signs and dim interiors. Fix: more frame depth and display detail. **Suspected** - The penthouse looks broad and heavy. The 1930s photo confirms a stepped brick penthouse with vertical ribs, but not its exact width from this angle. - The current shop arrangement cannot be checked from the photos."
+    }
+   ]
+  },
+  "whittemore-1": {
+   "scores": [
+    {
+     "reviewer": "Landmarks A",
+     "score": 4.0,
+     "reason": "4.** The sweeping slate roof, dormer, eyebrow vent, green copper bay, Roman brick, leaded windows and brown entrance steps identify the house at once. Confirmed: 1. The large street trees (x 160-500 and 550-960, y 0-260) have tall, blocky crowns with abrupt lower edges. The photo trees are lower, looser and more spreading. Fix: reshape the crowns and add lower limbs. 2. The roof is right in outline but reads as smoother and more faceted than the photos, where the slate visibly curves and flares around the dormer and eaves. Fix: more curvature at the dormer cheeks and eaves, and more slate variation. 3. The brick is a fairly even orange-brown with repeated streaks. The photos show a stronger mix of tan, orange and dark brown. Fix: wider per-brick colour range. 4. The parked cars (x 0-705, y 570-670) are simplified, with plain paint and glass. Fix: better reflections and trim. Suspected: - The skylights on the left roof slope in the 2008-era photo are not visible here. The angle or a later change may explain it. - No US flag is visible by the door from this angle. It does appear in whittemore-2, so the trunk may hide it."
+    },
+    {
+     "reviewer": "Landmarks B",
+     "score": 4.0,
+     "reason": "4 **Reason:** The copper bow window, sweeping slate roof, wide dormer, eyebrow vent, polygonal bays and thin Roman brick are all right, but the roof and trees are stiffer than the real ones. **Confirmed, worst first** 1. Roof, centre and both ends: the slopes read as straight facets with hard creases. The photos show soft, continuous curves and a flared edge at the eaves. Fix: smooth the slope transitions and strengthen the flare. 2. Two big street trees: dense crowns cut off in odd shapes on long bare trunks, one of them across the front. The photos show lower, spreading branches with gaps. Fix: reshape the crowns and add lower limbs. 3. Brick: an even orange-pink with long horizontal streaks. The photos show tan, orange and dark brown bricks mixed piece by piece. Fix: more variation per brick, less streaking. 4. Parked cars: smooth and toy-like, especially the red one. Fix: better glass, panel gaps and reflections. **Suspected** - An older photo shows long skylights on the left roof slope. None are visible here. They may be hidden from this angle or may have been removed."
+    }
+   ]
+  },
+  "whittemore-2": {
+   "scores": [
+    {
+     "reviewer": "Landmarks A",
+     "score": 4.0,
+     "reason": "4.** This is one of the closest matches to its photos: faceted corner tower, diamond brick panels, copper bay, flags, magnolia, painted donkey and purple border are all in place. Confirmed: 1. The magnolia (x 640-1110, y 0-520) has loose leaves that seem to float at its edge (x 660-720), and a busy, speckled texture. Fix: attach edge leaves to twigs, and use larger glossy leaf clusters. 2. The garden shrubs (x 360-980, y 540-780) are soft, rounded mounds, and the purple flowers are stiff spikes. Fix: more varied leaf shapes and denser, arching clumps. 3. The donkey (x 580-642, y 495-635) has smooth, simplified paint and modelling beside the photos. Fix: clearer painted pattern, eyes and muzzle. 4. The paving at left and right is very clean, with a regular grid. Fix: stains, chips and tone changes. Suspected: the tall cream block behind (x 235-610, y 120-560) has a large, nearly blank side wall. The photos do not show it from here."
+    },
+    {
+     "reviewer": "Landmarks B",
+     "score": 4.0,
+     "reason": "4 **Reason:** The corner bay with diamond brick panels, leaded windows, magnolia, flags and painted donkey make the exact corner obvious, but planting and brick show their digital origin up close. **Confirmed, worst first** 1. Corner bay brick: stretched, streaky courses, most visible between the two floors. The photos show crisp, separate thin bricks. Fix: a sharper brick texture at the correct scale. 2. Front garden: rounded shrub balls and stiff purple flower spikes spread too evenly. The photos show looser, layered planting with groups and gaps. Fix: cluster the plants and vary their size. 3. Street trees, left and right: dense, blurry leaf masses, and the trunks at right have a coarse camouflage pattern. Fix: finer leaves and subtler bark. 4. Donkey, centre: recognisable, but smooth and simplified in the face and paint pattern. Fix: add the painted detail and facial modelling. 5. Tall building behind, left: a large blank side wall with a few small windows. Fix: subtle texture and staining. **Suspected** - The garden's pointed front edge and kerb look plausible, but no photo shows this exact corner."
+    }
+   ]
+  },
+  "metro-q-1": {
+   "scores": [
+    {
+     "reviewer": "Landmarks A",
+     "score": 4.0,
+     "reason": "4.** The tilted glass canopy, curved wall with the Whitman lines, escalator numbers N01-N03, FDC sign and 1525 plaque make the spot exact. Confirmed: 1. The foreground (y 600-900) is mostly dark paving crossed by heavy, soft shadow bands that overpower the scene. Fix: crisper, lighter canopy shadows with more bounce light. 2. The escalator housings (x 160-1440, y 415-605) look like smooth, brown-black moulded shells. The north-entrance photo shows darker, glossier panels with clearer seams. Fix: sharper panel joints, fasteners and reflections. 3. The canopy glass is very clean and the ribs are one flat grey. The photo shows dirt, leaves, and bright and dark sides on the steel. Fix: light dirt on the glass and more metallic contrast. 4. The wall lettering (x 485-1120, y 385-408) is thin and hard to read at this distance. The photo lettering is also faint, so this is slight. Fix: a little more carved depth. Suspected: the stone building behind (x 665-1100, y 80-365) has the right arched windows, but its upper floors and its \"SAV...\" sign cannot be checked."
+    },
+    {
+     "reviewer": "Landmarks B",
+     "score": 4.0,
+     "reason": "4 **Reason:** The glass canopy, curved supports, inscribed wall, escalator housings, FDC sign and 1525 plaque match the main photo closely, but the fixed framing cuts off the canopy and the foreground is heavy. **Confirmed, worst first** 1. Escalator housings, centre: the tops are brownish and the curved ends look like smooth plastic drums. The front-on photo shows darker, glossy metal with sharper reflections. Fix: darker metal, clearer reflections and finer panel seams. 2. Lower half: large dark paving crossed by thick, blurry canopy shadows. The photo has stronger light and dark contrast and more surface litter. Fix: sharper shadow edges and brighter sunlit paving. 3. Canopy, top: the front rim and much of the arch are cropped, so the famous oval outline is lost. This comes from the fixed camera. A model change cannot fix it, and I did not mark it down heavily. 4. Glass panels: very faint, so parts of the canopy read as an open grid. Fix: light reflections, dirt and a few leaves. **Suspected** - The stone bank building behind looks right in type. The photo shows only its arched windows under the canopy, so its upper floors cannot be checked."
+    }
+   ]
+  },
+  "metro-q-2": {
+   "scores": [
+    {
+     "reviewer": "Landmarks A",
+     "score": 4.0,
+     "reason": "4.** The elliptical canopy, V-shaped struts, drum wall, inscription and escalator tops clearly say Q Street. Confirmed: 1. The trees (x 0-550 and 985-1440) are dark, dense and similar, and hide part of the canopy. Fix: lighter, more open crowns with varied trunks. 2. The canopy rim (x 210-1240, y 125-300) reads as a thick, smooth, plastic-looking band. The photo shows a slimmer segmented steel edge. Fix: a thinner profile, visible segment joints and a more metallic finish. 3. The planter at lower right (x 805-1440, y 505-900) has repeated leaves and stiff purple spikes, which show because it is so close. Fix: more plant variety and finer leaves. 4. The foreground paving is broad and plain, and the scattered leaves look like flat chips (x 90-690, y 600-830). Fix: more surface wear, and curled or fewer leaves. Suspected: the benches, planter and manhole layout. No supplied photo shows the entrance from this side. **Most useful fixes across the set** 1. Tree crowns: the most common fault, in eight of the ten views and mentioned for the magnolia in a ninth. 2. Plain, clean road and paving in the foregrounds. 3. Soft carving on the fountain and the Patterson Mansion. 4. Water that looks like cords rather than breaking sheets. 5. The Metro canopy beside the Dupont Circle Building, which is the clearest single mismatch of form or material."
+    },
+    {
+     "reviewer": "Landmarks B",
+     "score": 4.0,
+     "reason": "4 **Reason:** The tilted oval canopy on V-shaped struts over the curved granite wall is clearly this entrance, and the setting is believable, but the structure and planting are slightly heavy. **Confirmed, worst first** 1. Canopy rim, across the centre: a thick, plain, pale band. The front-on photo shows a slimmer double ring with visible layers. Fix: thin the edge and separate the two rings. 2. Outer wall: evenly grey, with soft tree shadows and little granite grain. The photos show speckled stone, clear joints and water staining. Fix: add grain and staining. 3. Planter, lower right: large, repeated leaves and stiff flower spikes look artificial this close. Fix: more leaf variety and softer spikes. 4. Foreground trees: thin, dark, smooth trunks with dense crowns. The photos show patchy-barked, more open trees. Fix: better bark and looser crowns. **Suspected** - No supplied photo shows the entrance from this side. The stone benches, planter, utility covers and exact tree positions are therefore unconfirmed."
+    }
+   ]
+  },
+  "street-q": {
+   "scores": [
+    {
+     "reviewer": "Streets A",
+     "score": 4.0,
+     "reason": "4.** The Gaff House brick and quoins on the left, and the red-brick, tan tower, maroon, pale blue and tan houses on the right, match the Q Street sidewalk photo very closely. Confirmed 1. Near sycamore trunk (590-740, 0-900): it fills the centre, and its bark looks like painted camouflage with hard-edged patches. The photo shows paler, smoother bark with finer flakes. Fix: a paler base, smaller layered patches and slight relief. Moving the tree a little would also open the view. 2. Right-hand brick house (1190-1440, 20-510): large, flat wall with simple windows. Fix: brick variation, deeper reveals and weathering. 3. Tan tower house (985-1230, 25-520): the shape is right, but the patterned brick panel and stone trim are softer than in the photo. Fix: sharpen both. 4. Parked vehicles (725-850 and 1010-1330): glossy, simplified bodies. Fix: better glass and panel detail. Suspected - The tall plain building behind the left houses (320-405, 190-500) looks generic. No photo shows it clearly."
+    },
+    {
+     "reviewer": "Streets B",
+     "score": 4.0,
+     "reason": "4 The red-and-stone mansion at left and the brick, tan tower, oxblood and pale blue houses at right match the photos well. Confirmed: 1. Centre: a plane tree trunk blocks the middle of the view. The species is right, but it hides the street. The camera is fixed; move the tree only if its real position allows. 2. Same trunk: the bark is a blurry camouflage pattern. The photo shows crisp flaking plates on pale wood. Fix: sharper, smaller patches with edges. 3. Right: the large brick house wall is flat and plain. Fix: brick variation and deeper reveals. 4. Right: the black car is a dark mass with little form. Fix: better paint reflection and detail. Suspected: - The tan tower's patterned panels look simplified compared with the photos."
+    }
+   ]
+  },
+  "street-p": {
+   "scores": [
+    {
+     "reviewer": "Streets A",
+     "score": 4.0,
+     "reason": "4.** The Toronto's stacked grey bays, the brick pavement, the glass annex with balconies and the edge of the Blaine Mansion identify the corner. Confirmed 1. Toronto bay panels (250-550, 0-390): the ovals contain simple swirls. The photo shows raised heads or masks in round frames, beside lattice panels. Fix: model the heads with real depth. 2. Trees (610-750, 845-965, 975-1040, 1090-1195): small, ball-shaped and too alike. Fix: more irregular young street trees. 3. Annex (1105-1440, 45-545): glass panes vary abruptly between pale and black, and the balcony fronts look like solid white slabs. The photos show perforated or mesh panels in metal frames. Fix: consistent reflections and semi-transparent panels. 4. Bookshop windows (40-350, 240-610): the shelves look flat and illustrated. Fix: more depth, and glass reflections over the interior. Suspected - The far end of the street (760-870, 385-530) is plain and may be simplified too close to the camera."
+    },
+    {
+     "reviewer": "Streets B",
+     "score": 4.0,
+     "reason": "4 The Toronto's ornamented bays, the brick pavement, the annex and the edge of the Blaine house place it clearly. Confirmed: 1. Right: annex balcony fronts read as solid pale slabs; the photos show framed, perforated, partly see-through panels. Fix: mesh transparency and visible rails. 2. Left: the Toronto's cast panels are present but shallow and repetitive; the photo shows deeper medallions and lattice. Fix: more relief and shadow. 3. Foreground: brick paving is clean and evenly patterned. Fix: settlement, colour variation, dirt. 4. Right: the restaurant front is sparse; the photo shows tables, planters and signs. Fix: add furniture. Suspected: - Mid-distance buildings on the right look generic. The supplied photos do not cover them from this angle."
+    }
+   ]
+  },
+  "street-mass": {
+   "scores": [
+    {
+     "reviewer": "Streets A",
+     "score": 4.0,
+     "reason": "4.** Kossuth House, the red-brick house with its tall chimney, the cream and stone houses, the tall beige block and the grey-panelled annex closely match the 20th Street photos. Confirmed 1. Foreground road (lower 40%): blurred grey patches and thin drawn-looking cracks. Fix: sharper texture, real patch edges and tyre tracks. 2. Trees (220-500, 105-500 and 730-935, 250-520): bright, rounded crowns on thin trunks. The photos show tall trees with many upright branches. Fix: taller, finer crowns. 3. Kossuth House (1130-1440, 310-500): the sign is partly hidden by the signal, and the wall is flat. Fix: deeper window frames and light staining. The overlap comes from the fixed camera. Suspected - The cream house's roof balustrade (935-1005, 290-320) is clear in the photos but hard to see here. It may be missing or too low. - The slate roof on the stone house (1005-1065, 245-325) looks taller than in the photos."
+    },
+    {
+     "reviewer": "Streets B",
+     "score": 4.0,
+     "reason": "4 Very close to the supplied view at 20th Street: Kossuth House, red-brick house, cream house, tall stone block, and the metal-and-glass annex at left. Confirmed: 1. Bottom 40%: broad soft asphalt with a few drawn-looking cracks. Fix: finer, irregular cracking and patches. 2. Right: Kossuth House is smooth and pale with little stone jointing. Fix: joints, staining, deeper window reveals. 3. Left: the grey annex cladding is very uniform. Fix: slight panel variation and crisper seams. 4. Both sides: trees are compact balls; the photos show taller, finer, spreading crowns. Suspected: - The cream house should have a balustrade above its dark cornice. I could not make one out at this size."
+    }
+   ]
+  },
+  "street-conn": {
+   "scores": [
+    {
+     "reviewer": "Streets A",
+     "score": 4.0,
+     "reason": "4.** The blue-awning bank, long pedimented stone block, mansard house, corner bank, underpass wall and Dupont Circle banner make the place clear. Confirmed 1. Stone fronts (145-720, 290-510): adjoining buildings share nearly the same flat beige, and the carving is shallow. The photos show more weathering and deeper window recesses. Fix: separate the stone tones, add staining and deepen the recesses. 2. Signs (420-1350): the bank at right reads \"DUPONT SAVINGS BANK\" where the photo shows PNC Bank, and the shop names appear invented. A local would notice. If this is deliberate, to avoid trademarks, it remains a limit on recognition. 3. Foreground road (lower 35%): a large, plain surface. Fix: joints, patches and wear. 4. Street trees (200-250 and 395-480): small, round and toy-like. Fix: larger, irregular crowns. Suspected - The railing is black here. Older photos show green and newer ones show black, so it is probably right for today."
+    },
+    {
+     "reviewer": "Streets B",
+     "score": 4.0,
+     "reason": "4 The west-side row, the blue-awning bank, the corner bank, the underpass rail and the banner lamp identify the block. Confirmed: 1. Bottom third: plain road and kerb dominate. Fix: more surface detail and wear. 2. Middle row: the long stone building and its neighbours share nearly the same beige and flat light. Fix: separate stone tones, deepen window recesses, add soot under cornices. 3. Far left: the blue-awning bank looks flat; the photo shows strong piers and dark metal panels between floors. Fix: deeper piers and darker spandrels. 4. Signs: the building lettered \"Dupont Savings Bank\" carries PNC Bank lettering in the photo. If invented names are deliberate, this is a recognition cost, not an error. Suspected: - Shopfronts look evenly new and tidy; the photos of nearby blocks are busier. - The rail is black here. Some photos show it green and others black, apparently from different dates, so I do not count it as a fault."
+    }
+   ]
+  },
+  "street-nh": {
+   "scores": [
+    {
+     "reviewer": "Streets A",
+     "score": 4.0,
+     "reason": "4.** The office block, black two-storey oriel, limestone house, brick-over-stone house, yellow-brick house with round openings and turreted house appear in the right order. Confirmed 1. Near car (815-1125, 525-700): large, dark and simplified, with crude lights and glass. It is the weakest object in the picture. Fix: a better model, or a smaller, less prominent car. 2. Limestone fronts (910-1150, 60-550): carving around the door and cornice is soft, and the surface is very clean. Fix: crisper carving and weathering. 3. Left trees (190-425, 150-520): two upright, clumpy crowns on bare trunks. Fix: broader, irregular branching. 4. Office brick (1140-1440): strong, regular horizontal streaks that look like a texture. Fix: smaller brick scale and lower contrast. Suspected - The pale tower with a pointed slate roof (685-755, 280-480) does not match the pale gabled house the photos show beyond the turreted house. It may be a building farther along that the photos do not show."
+    },
+    {
+     "reviewer": "Streets B",
+     "score": 4.0,
+     "reason": "4 The limestone house, black oriel, red-brick house, yellow-and-oxblood house and brick office block follow the photos in the right order. Confirmed: 1. Right foreground: parked cars are large, dark and simplified, and draw the eye. Fix: better car models. 2. Right: the office block's brick is a flat, repeating, stripy texture. Fix: correct brick scale and tone variation. 3. Right, mid-distance: rough stone on the lower floors looks too smooth; the photos show heavy rock-faced blocks. Fix: real relief. 4. Right pavement: front planting is thinner than in the photos, which show shrubs and small trees before these houses. Fix: more varied planting. Suspected: - The turret farther up the row looks greyer and more sharply pointed than the low cone at 1527. It may be a different house. - I have no photo of the left-hand brick house with the slate roof in this group, so I cannot confirm it."
+    }
+   ]
+  },
+  "street-19": {
+   "scores": [
+    {
+     "reviewer": "Streets A",
+     "score": 4.0,
+     "reason": "4.** The bay-fronted painted and red-brick rows, twin black-edged gables, iron stairs and fenced gardens match 19th Street well. Confirmed 1. Street trees (870-1380, 0-700 and beyond): the near tree has a thin, straight trunk and a dense ball-like crown. The photos show older, rougher, forked trees. Fix: thicker, irregular trunks and more open crowns. 2. Pale bay house (180-540, 0-610): brick and trim are very clean and uniform. The photos show stronger shadow lines, decorative panels and paint wear. Fix: deeper mouldings and uneven paint. 3. Parked cars (1150-1440, 515-635): simplified bodies with flat glass. Fix: better reflections and panel gaps. 4. Garden (280-870, 540-690): plants look like repeated leaf clumps. Fix: more varied species and heights. Suspected - I could not match the nearest quoined red-brick house (0-200) or the pale bay house to a particular photo."
+    },
+    {
+     "reviewer": "Streets B",
+     "score": 4.0,
+     "reason": "4 A convincing 19th Street row: bays, iron stairs, deep gardens and the paired red gables seen in the photos. Confirmed: 1. Left foreground: brick and painted brick are too clean and even. The photos show worn paint, uneven brick and stains. Fix: tone variation and weathering. 2. Foreground: very large pale slabs fill the bottom third with little variety. Fix: smaller joints, repairs, edge dirt. 3. Down the block: painted fronts lose their corbelled brick and arched hoods and look simplified. Fix: carry cornice and hood depth further. 4. Right: the street tree crown is a dense ball on a thin trunk. Fix: looser branching. Suspected: - I could not match the nearest houses (quoined red brick, cream bay, dark red bay) to a supplied photo. They look plausible but may be invented."
+    }
+   ]
+  },
+  "circle-1": {
+   "scores": [
+    {
+     "reviewer": "Streets A",
+     "score": 4.0,
+     "reason": "4.** The fountain on its terrace, low hedges, globe lamps, post-and-chain edging and large spreading trees read clearly as the park. Confirmed 1. Fountain (770-830, 418-495): the bowl and water are right, but the carved figures on the shaft barely read. In the photos they are the fountain's main feature. Fix: deeper relief and stronger shadow between the figures and the corner piers. 2. Foliage (top left and top centre): leaves form dense clumps with abrupt edges and a repeated texture. Fix: finer, looser outer twigs and more light through the leaves. 3. Near trunk (1010-1130, 0-690): bark looks stretched and smooth, and the base meets the ground too neatly. The northwest-corner photo shows furrowed bark and a flared, rooted base. Fix: finer furrows and visible roots. 4. Hedge (490-830 and 960-1150, 495-525): reads as faceted blocks. Fix: a softer, leafier outline. Suspected - The lawn looks too evenly patterned, with leaves scattered too regularly."
+    },
+    {
+     "reviewer": "Streets B",
+     "score": 4.0,
+     "reason": "4 Spreading trees, post-and-chain edging, the globe lamp and the marble fountain read clearly as Dupont Circle. Confirmed: 1. Centre, both sides of the path: hedges are faceted blocks with oversized leaves. Fix: finer leaves and a softer clipped edge. 2. Centre: the fountain's carved figures do not read, and the falling water is a thin, flat streak. The photos show deep figure carving and broken water. Fix: stronger relief and shading, more broken water. 3. Upper half: leaf clumps end abruptly and look pasted onto bare limbs. Fix: more fine twigs between limb and leaf. 4. Foreground: grass is a blurred carpet with soft brown patches. Fix: blade detail near the camera and worn earth at the roots. Suspected: - The bark looks stretched and smooth on the large right-hand trunk; the photos show deeper, more broken ridges."
+    }
+   ]
+  },
+  "circle-2": {
+   "scores": [
+    {
+     "reviewer": "Streets A",
+     "score": 3.5,
+     "reason": "3.5.** The layout is right (curved kerb, bench ring, chains, fountain in the gap), but the landmark is small and weak, and most of the frame is road and generic trees. Confirmed 1. Fountain (650-745, 445-500): very pale, with little visible sculpture, and a thin tree trunk crosses just left of it. Fix: more contrast on the shaft and figures, and move that young tree out of the sightline. 2. Trees (whole upper half): crowns look like solid rounded masses, and the large right-hand tree (860-1380, 0-530) is made of separate leaf clumps with hard gaps. The circle photos show broad, fine-branched crowns. Fix: finer branching and continuous, feathered foliage. 3. Road (lower 40%): a large plain grey surface with soft cloudy patches. Fix: tyre wear, joints, patches and sharper aggregate. 4. Benches (0-1400, 500-530): a dense repeated line that merges into a picket pattern. Fix: clearer seats and backs, and breaks at the path entrances. Suspected - The buildings behind the trees give few clues to which side of the circle this is. More recognisable frontage would help."
+    },
+    {
+     "reviewer": "Streets B",
+     "score": 3.5,
+     "reason": "3.5 Benches, chain fence and fountain are right, but the picture is mostly blank road and generic trees. Confirmed: 1. Bottom 40%: empty, soft-textured asphalt with few markings. Fix: sharper aggregate, patches, tyre wear, gutter dirt. 2. Left and right: trees are rounded, dense and similar. The park photos show wide, low-forking, irregular crowns. Fix: wider, more open forms. 3. Centre: the fountain is small and pale, and its figures are not legible. The camera is fixed, so the fix is contrast and relief. 4. Behind the trees: surrounding buildings are faint fragments that add little sense of place. Fix: clear sightlines to one or two landmark fronts by adjusting crowns, only where tree positions allow. Suspected: - The bench row looks very regular and its supports appear to lean at the far ends. This may be perspective."
+    }
+   ]
+  },
+  "air-1": {
+   "scores": [
+    {
+     "reviewer": "Streets A",
+     "score": 4.0,
+     "reason": "4.** The circle, fountain, radiating avenues, underpass, blue-awning bank and tile-roofed corner bank are all clearly Dupont, but the background and foliage look like a model. Confirmed 1. Upper third (y 70-200): many buildings are plain boxes, some with no windows, in a narrow pink, brown and cream range. The change from detailed to simple is easy to see. Simple shapes are intended there, but the aerial photo shows windows and roof clutter well into the distance. Fix: faint window rows, more grey and white roofs, and a softer transition. 2. Park trees (510-950, 340-570): crowns are similar rounded clumps with hard edges. Fix: wider, flatter, merging crowns with more variation in size and tone. 3. Foreground roofs (0-560, 510-770, and right 1080-1440): large, clean, evenly mottled surfaces with repeated rooftop units. Fix: seams, patches, stains and varied equipment. Suspected - The tile roof on the corner bank (925-1010, 535-610) looks like a strip along one side. The photo shows a hipped roof that turns the corner. The angle makes this hard to confirm. - The paved areas beside the foreground street (590-780, 620-900) look too wide and bare."
+    },
+    {
+     "reviewer": "Streets B",
+     "score": 4.0,
+     "reason": "4 The circle, radiating avenues, underpass, bank with blue awnings and ring of large buildings are unmistakable; finish is what holds it back. Confirmed: 1. Upper third: buildings become plain boxes in a few repeated tans and reds. Much of this is the allowed simplification, but the change is noticeable. Fix: more roof and colour variation just past the detailed zone. 2. Centre: park trees merge into one lumpy mass of similar greens. Fix: vary crown size, height and tone. 3. Bottom centre: very wide, nearly empty pale paving on both sides of the avenue. Fix: planters, kiosks, tree pits, paving changes. Suspected: - Right of centre, grey corner bank: the tile reads as one sloping strip with flat roof behind. The photo of 1369 Connecticut shows tile turning the corner with a deep eave, but not the back of the roof. Check the hip at the corner."
+    }
+   ]
+  },
+  "air-2": {
+   "scores": [
+    {
+     "reviewer": "Streets A",
+     "score": 4.0,
+     "reason": "4.** The hotel with its white roof blade and canopy, the stepped brick office block and the fountain in its clearing place this view at once. Confirmed 1. Middle distance and skyline (0-600 and 600-920, y 200-300): repeated tan blocks with identical punched dark windows. Fix: vary window types, roof heights and colours. 2. Brick office block (445-700, 440-690): window bands are almost black with no reflections, so they look like slots. The New Hampshire Avenue photos show reflective glass. Fix: sky reflection and some blinds. 3. Trees along the streets (bottom and right): bright, lumpy crowns of similar size. Fix: as in air-1. Suspected - The horizon is a plain hazy ridge with no river or landmark. The aerial photo shows the Washington Monument and the Potomac, but it looks southeast along Connecticut, so they may be out of frame here. - The hotel's near end wall (900-1030, 500-660) looks blanker than it should. The hotel photo shows that end only at a steep angle."
+    },
+    {
+     "reviewer": "Streets B",
+     "score": 4.0,
+     "reason": "4 The hotel with its roof canopy, the brown-brick office block, the yellow mansard building and the fountain fix the location at once. Confirmed: 1. Upper band: mid-distance blocks are repeated boxes with identical punched windows. Fix: vary window rhythm, cornices and roof plant. 2. Horizon: an even haze over low hills, with no landmark. Fix: add simple distant silhouettes that belong in this direction. 3. Lower left and centre: flat roofs and side walls are clean and uniform next to the detailed fronts. Fix: staining, patches, parapet variation. Suspected: - The aerial photo, which looks southeast, shows the Washington Monument and the river. I cannot tell whether either falls inside this frame. Check the bearing before adding anything."
+    }
+   ]
+  }
+ }
+}

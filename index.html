@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dupont Circle in 3D</title>
+    <link rel="icon" href="data:," />
+    <script>if (/[?&]ui=0(&|$)/.test(location.search)) document.documentElement.classList.add('no-ui');</script>
+    <link rel="stylesheet" href="/src/ui.css" />
+  </head>
+  <body>
+    <canvas id="view" tabindex="0" aria-label="3D view of Dupont Circle. W A S D or arrow keys walk, F switches to flying, H opens the controls help."></canvas>
+    <div id="ui">
+      <!-- Shown before any script arrives. The ten spokes follow the real bearings of the avenues and streets that meet at the circle. -->
+      <div class="loading">
+        <svg viewBox="-200 -200 400 400" aria-hidden="true">
+          <g class="spokes"><path transform="rotate(0)" d="M0-76V-320"/><path transform="rotate(36)" class="avenue" d="M0-76V-320"/><path transform="rotate(88)" d="M0-76V-320"/><path transform="rotate(112)" class="avenue" d="M0-76V-320"/><path transform="rotate(154)" class="avenue" d="M0-76V-320"/><path transform="rotate(180)" d="M0-76V-320"/><path transform="rotate(216)" class="avenue" d="M0-76V-320"/><path transform="rotate(268)" d="M0-76V-320"/><path transform="rotate(294)" class="avenue" d="M0-76V-320"/><path transform="rotate(334)" class="avenue" d="M0-76V-320"/></g>
+          <circle class="ring" r="68"/><circle class="basin" r="11"/>
+        </svg>
+        <div class="loading-text">
+          <h1>Dupont Circle</h1>
+          <p class="loading-state">Loading</p>
+          <div class="loading-bar" role="progressbar" aria-label="Loading the 3D view" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,5 @@
+// The fixed 90 second walk and fly route used by V9 to V12. Keyframes: seconds, x, z, eye height above ground (walk) or absolute y (fly), yaw and pitch in degrees.
+import type { Player } from './controller.ts'; import { EYE } from './controller.ts'; import keys from '../contracts/route.json';
+export const ROUTE_SECONDS = 90; type K = { t: number; x: number; z: number; h: number; yaw: number; pitch: number; mode: string };
+const K = keys as K[]; const cr = (a: number, b: number, c: number, d: number, u: number) => 0.5 * (2 * b + (c - a) * u + (2 * a - 5 * b + 4 * c - d) * u * u + (3 * b - a - 3 * c + d) * u * u * u);
+export function routeAt(s: number, p: Player) { let i = 0; while (i < K.length - 2 && s >= K[i + 1].t) i++; const a = K[Math.max(0, i - 1)], b = K[i], c = K[i + 1], d = K[Math.min(K.length - 1, i + 2)], u = Math.min(1, (s - b.t) / (c.t - b.t)); const f = (k: 'x' | 'z' | 'h' | 'yaw' | 'pitch') => cr(a[k], b[k], c[k], d[k], u); p.mode = 'fly'; p.x = f('x'); p.z = f('z'); const g = p.world.ground(p.x, p.z) ?? 0; p.y = g + f('h') - EYE; p.yaw = (f('yaw') * Math.PI) / 180; p.pitch = (f('pitch') * Math.PI) / 180; }

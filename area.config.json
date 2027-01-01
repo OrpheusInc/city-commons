@@ -1,0 +1,23 @@
+{
+  "id": "dupont-circle",
+  "name": "Dupont Circle",
+  "bounds": { "west": -77.0463, "south": 38.90745, "east": -77.0405, "north": 38.91195 },
+  "origin": { "lon": -77.0434, "lat": 38.9097 },
+  "tileGrid": 2,
+  "surroundMeters": 250,
+  "raw": {
+    "buildings": ["data/raw/buildings-0.json", "data/raw/buildings-125.json", "data/raw/buildings-250.json"],
+    "footprints": "data/raw/footprints.geojson",
+    "trees": "data/raw/trees.geojson",
+    "osm": "data/raw/osm.json",
+    "dem": "data/raw/dem.tif"
+  },
+  "heightField": "MAX_Z",
+  "landmarks": [
+    { "id": "fountain", "name": "Dupont Circle Fountain", "osm": 297304609 },
+    { "id": "patterson", "name": "Patterson Mansion", "osm": 67079996 },
+    { "id": "dupont-building", "name": "Dupont Circle Building", "osm": 1210839732 },
+    { "id": "whittemore", "name": "Whittemore House", "osm": 66834069 },
+    { "id": "metro-q", "name": "Q Street Metro Entrance", "osm": null }
+  ]
+}
