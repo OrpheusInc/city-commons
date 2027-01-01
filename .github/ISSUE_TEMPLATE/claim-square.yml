@@ -1,0 +1,38 @@
+name: Claim a square
+description: Reserve one 500 by 500 meter square for seven days
+title: "Claim DC-"
+labels: ["claim"]
+body:
+  - type: input
+    id: square
+    attributes:
+      label: Square
+      description: The ID shown on the map, such as DC-E03-N08
+      placeholder: DC-E03-N08
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Name to show on the map
+      description: Your name, a nickname or your GitHub username. This will be public.
+    validations:
+      required: true
+  - type: dropdown
+    id: know
+    attributes:
+      label: How well do you know this area?
+      options: ["I live or work there", "I visit sometimes", "I don't know it yet"]
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you start
+      options:
+        - label: I've read CONTRIBUTING.md and will use only open data and openly licensed sources.
+          required: true
+        - label: I'll use my own AI account and won't share any login or key.
+          required: true
+        - label: I know the claim ends after seven days without an update.
+          required: true
