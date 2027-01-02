@@ -1,0 +1,9 @@
+{
+  "updated": "2027-01-01",
+  "squares": {
+    "0,0": { "status": "built", "title": "Dupont Circle", "by": "Orpheus" },
+    "0,1": { "status": "progress", "title": "18th Street link", "by": "Orpheus" },
+    "0,2": { "status": "progress", "title": "Adams Morgan", "by": "Orpheus" },
+    "0,3": { "status": "progress", "title": "Adams Morgan, north edge", "by": "Orpheus" }
+  }
+}

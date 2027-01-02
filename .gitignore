@@ -7,3 +7,4 @@ dist
 data/derived/
 public/assets/
 .claude/worktrees/
+_site
